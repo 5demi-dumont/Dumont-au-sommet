@@ -4715,6 +4715,48 @@ On pose pour $n\in \N,\ I_n=\displaystyle\int_0^1f(t)^ndt$.
 	\item En déduire un calcul de $\displaystyle\sum_{n=0}^{+\infty}(-1)^n\int_0^{\pi/2}\sin^n(t)dt$.
 \end{enumerate}
 
+\section{Logarithme complexe}
+\textcolor{blue}{\hyperref[Logarithme complexe corrigé]{[Corrigé]}}\\
+\label{Logarithme complexe}
+\begin{enumerate}[leftmargin=*]
+	\item \begin{enumerate}[label=\alph*.]
+		\item Soit $A$ une partie de $[0,1]$ à la fois ouverte et fermée dans $\R$ qui contient $0$. Montrer que $A=[0,1]$.
+		\item Soit $A$ une partie connexe par arcs d'un espace vectoriel normé. Montrer que les seules parties de $A$ à la fois ouvertes et fermées dans $A$ sont $\emptyset$ et $A$.
+	\end{enumerate}
+\end{enumerate}
+On note $\D=\{z\in \C,\ |z|\leq 1\}$ et $\partial\D=\{z\in \C,\ |z|=1\}$. On munit l'espace vectoriel $\mathcal C(\D,\C)$ de la norme uniforme $||f||_\infty=\sup\limits_{z\in \D}|f(z)|$.
+\begin{enumerate}[resume,leftmargin=*]
+	\item Montrer que $G:=\mathcal C(\D,\C^*)$ est un groupe pour le produit de fonction ponctuel.\\
+	Dans la suite on notera $\tilde f$ l'inverse de $f\in G$.
+	\item On se donne $(f_n),(g_n)\in G^\N$ des suites de fonctions qui convergent uniformément respectivement vers $f$ et $g$ sur $\D$.\\
+	Montrer que $(f_ng_n)$ et $(\tilde f_n)$ convergent uniformément respectivement vers $fg$ et $\tilde f$ sur $\D$.
+	\item \begin{enumerate}[label=\alph*.]
+		\item Montrer que $\C^*$ est une partie connexe par arcs de $\C$.
+		\item En déduire que $G$ est une partie connexe par arcs de $\mathcal C(\D,\C)$.
+	\end{enumerate}
+	\item \begin{enumerate}[label=\alph*.]
+		\item Soit $H$ un sous-groupe de $G$ d'intérieur non vide (dans $G$). Montrer que $H$ est ouvert dans $G$.\\
+		\textit{Indication : montrer que $\forall g\in G,\ \widering{gH}=g\ring H$.}
+		\item En utilisant la relation d'équivalence $\sim$ définie par :
+		$$\forall (g,g')\in G^2,\ g\sim g'\iff g^{-1}g'\in H$$
+		montrer que $H$ est fermé dans $G$, puis que $H=G$.
+	\end{enumerate}
+	\item On veut montrer que toute fonction continue $f:\D\to \C^*$ admet un logarithme continu : $$\exists g\in \mathcal C(\D,\C),\ f=\exp(g)$$
+	Pour cela on considère $H$ l'ensemble des fonctions de $G$ qui admettent un logarithme continu.
+	\begin{enumerate}[label=\alph*.]
+		\item Montrer que $H$ est un sous-groupe de $G$.
+		\item On pose pour $z\in \D\setminus\partial\D,\ \Ln(1+z)=\displaystyle\sum_{n=1}^{+\infty}\frac{(-1)^{n-1}}{n}z^n$. Justifier que $\Ln(1+\cdot)$ est bien définie et continue sur $\D\setminus\partial\D$.
+		\item On fixe $\theta\in \R$ et on pose $\fonction{f_\theta}{[0,1[}{\C}{r}{e^{\Ln(1+re^{i\theta})}}$. Trouver une équation différentielle vérifiée par $f_\theta$ et en déduire que $\forall r\in [0,1[,\ f_\theta(r)=1+re^{i\theta}$.
+		\item Conclure.
+	\end{enumerate}
+	\item On va maintenant démontrer un cas particulier du théorème de Brouwer : toute fonction continue $f:\D\to \D$ admet un point fixe.
+	\begin{enumerate}[label=\alph*.]
+		\item Soit $r:\D\to \partial\D$ une fonction continue. Montrer qu'il existe une fonction $\theta:\D\to \R$ continue telle que $r=\exp(i\theta)$.
+		\item Montrer que $r$ ne peut pas être égale à l'identité de $\partial\D$ sur $\partial\D$.
+		\item Conclure.
+	\end{enumerate}
+\end{enumerate}
+
 \section{Lemme de Hochschild \xens{5}}
 \textcolor{blue}{\hyperref[Lemme de Hochschild corrigé]{[Corrigé]}}\\
 \label{Lemme de Hochschild}
@@ -11738,6 +11780,95 @@ Démontrer l'équivalence des deux affirmations suivantes :
 		D'autre part, $\displaystyle\lim_{x\to 1^-}W(-x)=\frac{2}{\pi}\int_0^{\pi/2}\frac{dt}{1+\sin t}$. Puis par le changement de variable $u=\dfrac{\pi}{2}-t$,
 		$$\int_0^{\pi/2}\frac{dt}{1+\sin t}=\int_0^{\pi/2}\frac{du}{1+\cos u}=\int_0^{\pi/2}\frac{du}{2\cos\left(\frac{u}{2}\right)^2}=\left[\tan\left(\frac{u}{2}\right)\right]_0^{\pi/2}=1$$
 		Ainsi on calcule $\displaystyle\sum_{n=0}^{+\infty}(-1)^n\int_0^{\pi/2}\sin^n(t)dt=\frac{\pi}{2}\sum_{n=0}^{+\infty}(-1)^nW_n=\frac{\pi}{2}$.
+	\end{enumerate}
+	
+	\subsection{Logarithme complexe}
+	\label{Logarithme complexe corrigé}
+	\textcolor{blue}{\hyperref[Logarithme complexe]{[Enoncé]}}\\
+	\begin{enumerate}[leftmargin=*]
+		\item \begin{enumerate}[label=\alph*.]
+			\item L'ensemble $B=\{b\in [0,1],\ [0,b]\subset A\}$ est une partie non vide et majorée de $\R$, on peut donc considérer sa borne supérieure $s\in \R$. Montrons que $s\in A$ puis que $s=1$.\\
+			En premier lieu par la caractérisation séquentielle de la borne supérieure, $\exists b_n\in B^\N,\ b_n\unfty\longrightarrow s$. Or $B\subset A$ donc $A$ étant fermée, $s\in A$.\\
+			Ensuite supposons par l'absurde que $s<1$. Alors $A$ étant ouverte, $\exists \varepsilon>0,\ \forall t\in \R,\ |t-s|<\varepsilon\implies t\in A$.\\
+			Mais alors $s<t_s:=s+\varepsilon\in A$ puisque $|t_s-s|=\varepsilon$. Ceci contredit la maximalité de $s$ dans $A$ donc $s=1$. Ainsi $[0,1]\subset A$ puis $A=[0,1]$.
+			\item Tout d'abord $\emptyset$ et $A$ sont des parties de $A$ à la fois ouvertes et fermées dans $A$.\\
+			Ensuite soit $B$ une partie de $A$ à la fois ouverte et fermée dans $A$. Supposons $B$ non vide et montrons que $B=A$. On se donne $b\in B\subset A$. Fixons $a\in A$. Comme $A$ est connexe par arcs on sait qu'il existe une fonction continue $\gamma:[0,1]\to A$ telle que $\gamma(0)=b$ et $\gamma(1)=a$. On considère alors $\tilde B=\gamma^{-1}(B)$. $\tilde B$ est une partie ouverte/fermée de $[0,1]$ comme image réciproque par une fonction continue d'une partie ouverte/fermée de $A$. De plus $b\in B\implies 0\in \tilde B$ donc d'après la question précédente $\tilde B=[0,1]$. D'où $\gamma(1)=a\in B$.
+		\end{enumerate}
+		\item La structure de groupe se déduit de celle de $\C^*$ : le neutre de $G$ est la fonction constante égale à $1$ et l'inverse de $f\in G$ est $\tilde f:z\mapsto \dfrac{1}{f(z)}$.
+		\item $\forall z\in \D$ :
+		\begin{align*}
+			|f_n(z)g_n(z)-f(z)g(z)|&\leq |f_n(z)g_n(z)-f_n(z)g(z)|+|f_n(z)g(z)-f(z)g(z)|\\
+			&=|f_n(z)||g_n(z)-g(z)|+|f_n(z)-f(z)||g(z)|\\
+			&\leq ||f_n||_\infty||g_n-g||_\infty+||f_n-f||_\infty||g||_\infty
+		\end{align*}
+		$||f_n||_\infty\unfty\longrightarrow ||f||_\infty$ donc le membre de droite tend vers $0$ lorsque $n$ tend vers $+\infty$.\\
+		Ainsi $||f_ng_n-fg||_\infty\leq ||f_n||_\infty||g_n-g||_\infty+||f_n-f||_\infty||g||_\infty\unfty\longrightarrow 0$.\\
+		Et $\forall z\in \D,\ |\tilde f_n(z)-\tilde f(z)|=\left|\dfrac{f(z)-f_n(z)}{f_n(z)f(z)}\right|\leq \dfrac{||f-f_n||_\infty}{|f_n(z)||f(z)|}$.\\
+		Comme $f$ est continue sur le compact $\D$, elle admet un minimum $m>0$.\\
+		Pour $n$ assez grand on a $||f-f_n||_\infty\leq \dfrac{m}{2}$ et donc $|f_n(z)|\geq |f(z)|-|f_n(z)-f(z)|\geq m-\dfrac{m}{2}=\dfrac{m}{2}$.\\
+		Ainsi $|\tilde f_n(z)-\tilde f(z)|\leq \dfrac{2||f-f_n||_\infty}{m^2}$. D'où $||\tilde f_n-\tilde f||_\infty\leq \dfrac{2||f-f_n||_\infty}{m^2}\unfty\longrightarrow 0$.
+		\item \begin{enumerate}[label=\alph*.]
+			\item Soit $z\in \C$. Si le segment reliant $z$ à $1$ ne passe pas par $0$ alors il constitue un chemin de $z$ à $1$ dans $\C^*$. Sinon $z$ est réel négatif et on scinde le chemin en deux en empruntant d'abord le segment de $z$ à $i$ puis de $i$ à $1$ par exemple.
+			\item Pour $z\in \C^*$ on note $z_G\in G$ la fonction constante égale à $z$. Par connexité de $\C^*$, toutes les fonctions constantes sont dans la même composante connexe. Soit maintenant $f\in G$ et montrons que $f$ est reliée à $f(0)_G$. Pour cela on considère le chemin
+			$$\fonction{\gamma}{[0,1]}{G}{t}{(z\mapsto f(tz))}$$
+			$\gamma(0)=f(0)_G$ et $\gamma(1)=f$. Il reste à montrer que $\gamma$ est continue.\\
+			$f$ étant continue sur le compact $\D$, par le théorème de Heine $f$ est uniformément continue sur $\D$ :
+			$$\forall \varepsilon>0,\ \exists \delta>0,\ \forall x,y\in \D,\ |x-y|<\delta\implies |f(x)-f(y)|<\varepsilon$$
+			Fixons $\varepsilon>0$. Soient $t_1,t_2\in [0,1]$ tels que $|t_1-t_2|<\delta$. Alors $|t_1z-t_2z|\leq |t_1-t_2||z|<\delta$.\\
+			Pour tout $z\in \D$ on a alors $|\gamma(t_1)(z)-\gamma(t_2)(z)|=|f(t_1z)-f(t_2z)|<\varepsilon$. D'où $||\gamma(t_1)-\gamma(t_2)||_\infty<\varepsilon$, i.e $\gamma$ est continue.
+		\end{enumerate}
+		\item \begin{enumerate}[label=\alph*.]
+			\item Pour $g\in G$ on note $\fonction{\tau_g}{G}{G}{g'}{gg'}$. D'après la question $3$, $\tau_g$ est continue et de réciproque $\tau_g^{-1}=\tau_{g^{-1}}$ continue.\\
+			Alors $g\ring H=\tau_g(\ring H)=\widering{\tau_g(H)}=\widering{gH}$. En effet $\tau_g(\ring H)=\tau_{g^{-1}}^{-1}(\ring H)$ est un ouvert de $G$ contenu dans $\tau_g(H)$ et si $U$ est un ouvert de $G$ contenu dans $\tau_g(H)$ alors $\tau_g^{-1}(U)$ est un ouvert de $G$ contenu dans $H$ d'où $\tau_g^{-1}(U)\subset \ring H$ puis $U\subset \tau_g(\ring H)$.\\
+			Ensuite montrons que $H=\ring H$.\\
+			On sait qu'il existe $h_0\in \ring H$. Alors $\forall h\in H,\ h=\in hh_0^{-1}\ring H=\widering{hh_0^{-1}H}=\ring H$ car $hh_0^{-1}\in H$.
+			\item La classe d'équivalence de $g\in G$ pour la relation $\sim$ est $gH$. En particulier la classe d'équivalence du neutre de $G$ est $H$.\\
+			On considère la partition de $G$ en classe d'équivalence pour la relation $\sim$ : $G=\displaystyle H\cup\bigsqcup_{i\in I}g_iH$.\\
+			Ainsi $G\setminus H=\displaystyle\bigsqcup_{i\in I}g_iH$ est un ouvert de $G$ comme réunion d'ouvert de $G$ d'où $H$ est fermé dans $G$.
+		\end{enumerate}
+		\item \begin{enumerate}[label=\alph*.]
+			\item Si $g\in \mathcal C(K,\C)$ alors par continuité de $\exp$ sur $\C$, $\exp(g)\in G$. Donc $H=\exp((\mathcal C(K,\C),+))$ est un sous-groupe de $(G,\times)$.
+			\item La série entière qui définit $\Ln(1+\cdot)$ a un rayon de convergence égal à $1$ par le critère de d'Alembert par exemple. Elle est donc continue et définie sur $\D\setminus\partial\D=\{z\in \C,\ |z|<1\}$.
+			\item $\forall 0\leq r<1,\ \Ln(1+re^{i\theta})=\displaystyle\sum_{n=1}^{+\infty}\frac{(-1)^{n-1}}{n}e^{in\theta}r^n$ est la somme d'une série entière en $r$ de rayon de convergence égal à $1$. C'est donc une fonction $\mathcal C^\infty$ de $r$ sur $[0,1[$ et on peut dériver terme à terme : $\displaystyle\frac{\partial}{\partial r}\Ln(1+re^{i\theta})=e^{i\theta}\sum_{n=1}^{+\infty}(-re^{i\theta})^{n-1}=\frac{e^{i\theta}}{1+re^{i\theta}}$.\\
+			Ainsi $f_\theta\in \mathcal C^\infty([0,1[,\C)$ et $\forall 0\leq r<1,\ f_\theta'(r)=\dfrac{e^{i\theta}}{1+re^{i\theta}}f_\theta(r)$.\\
+			Or la fonction $g_\theta:r\mapsto 1+re^{i\theta}$ est aussi solution de cette équation différentielle sur $[0,1[$ et les deux solutions coïncident en $0$ : $g_\theta(0)=1=f_\theta(0)$. Par unicité de la solution d'un problème de Cauchy, $\forall r\in [0,1[,\ f_\theta(r)=g_\theta(r)$.
+			\item On veut montrer que $H=G$. Comme $H$ est un sous-groupe de $G$ il suffit par la question 5 de montrer que $H$ est d'intérieur non vide dans $G$. Montrons alors que $1_G\in \ring H$.\\
+			Pour cela on se donne $g\in G$ tel que $||g-1_G||_\infty<1$ et on pose $f=g-1_G$. Alors $\forall z\in \D,\ |f(z)|<1$.\\
+			Ainsi $\Ln\circ g:\D\to \C$ est bien définie, continue et vérifie, $\forall z\in \D,\ \exp(\Ln\circ g(z))=\exp(\Ln(1+f(z)))=1+f(z)=g(z)$.\\
+			Ceci montre que $H$ contient la boule ouverte de $G$ de centre $1_G$ et de rayon $1$, donc que $1_G\in \ring H$. Par conséquent $H=G$ ce qui conclut.
+		\end{enumerate}
+		\item \begin{enumerate}[label=\alph*.]
+			\item Soit $r:\D\to \partial\D$ une fonction continue telle que $r_{|\partial\D}=\Id_{\partial\D}$.\\
+			D'après la question précédente il existe une fonction continue $g:\D\to \C$ telle que $r=e^g$.\\ $1=|r|=|e^{\Re(g)+i\Im(g)}|=e^{\Re(g)}$. Donc $\Re(g)=0$ et on peut écrire $r=e^{i\theta}$ avec $\theta:\D\to \R$ une fonction continue.
+			\item On sait que $\forall \alpha\in \R,\ e^{i\alpha}=r(e^{i\alpha})=e^{i\theta(e^{i\alpha})}$. Donc $\exists k(\alpha)\in \Z,\ \theta(e^{i\alpha})=\alpha+2k(\alpha)\pi$.\\
+			Or $k=\dfrac{1}{2\pi}(\theta\circ\exp(i\Id_\R)-\Id_\R)$ est continue. D'après le TVI son image est un intervalle inclus dans $\Z$, donc un singleton i.e $k$ est constante égale à $k(0)$.\\
+			Mais alors $\alpha+2k(0)\pi=\theta(e^{i\alpha})=\theta(e^{i(\alpha+2\pi)})=\alpha+2\pi+2k(0)\pi$ ce qui est absurde.\\
+			Par conséquent il n'existe pas de fonction continue $r:\D\to \partial\D$ dont la restriction à $\partial\D$ soit l'identité de $\partial\D$.
+			\item Soit $f:\D\to \D$ une fonction continue. On suppose que $f$ n'admet pas de point fixe. On va construire à partir de $f$ une fonction $r:\D\to \partial\D$ continue, égale à l'identité de $\partial\D$ sur $\partial\D$.\\
+			Pour tout $z\in \D$ on sait que $z-f(z)\ne 0$. On définit alors $r(z)$ comme l'unique point d'intersection de $\partial\D$ et de la demi-droite d'origine $f(z)$ et de direction $z-f(z)$ :
+			\begin{center}
+				\begin{tikzpicture}
+					\draw (0,0) circle (2);
+					\draw (1.7,1.7) node {$\partial\D$};
+					\draw (-0.9,1.2) -- (-0.7,1.2);
+					\draw (-0.8,1.1) -- (-0.8,1.3);
+					\draw (-0.8,1.2) node[anchor=north east] {$f(z)$};
+					\draw (0.5,0.1) -- (0.7,0.1);
+					\draw (0.6,0) -- (0.6,0.2);
+					\draw (0.6,0.1) node[anchor=north east] {$z$};
+					\draw[->] (-0.8,1.2) -- (2.7,-1.55);
+					\draw[red] (1.7,-0.85) -- (1.9,-0.85);
+					\draw[red] (1.8,-0.95) -- (1.8,-0.75);
+					\draw[red] (1.8,-0.85) node[right] {$r(z)$};
+				\end{tikzpicture}
+			\end{center}
+			Il existe un unique réel $t(z)>0$ tel que $r(z)=f(z)+t(z)(z-f(z))$ et $|r(z)|=1$. Par définition $\forall z\in \partial\D,\ r(z)=z$.\\
+			Montrons que $r$ est continue. Il suffit de montrer que $t$ l'est.\\
+			On écrit $|r(z)|^2=1\iff 0=|f(z)|^2-1+2\proscal{f(z)}{z-f(z)}t(z)+|z-f(z)|^2t(z)^2:=P_z(t)$.\\
+			$P_z$ est un polynôme de degré $2$ en $t(z)$, de coefficient dominant positif et vérifiant $P_z(0)=|f(z)|^2-1\leq 0$ et $P_z(1)=|z|^2-1\leq 0$. Donc $P_z$ admet une racine négative et une racine supérieure ou égal à $1$. Cette dernière est donnée par :
+			$$t(z)=\frac{-\proscal{f(z)}{z-f(z)}+\sqrt{\proscal{f(z)}{z-f(z)}^2-|z-f(z)|^2(|f(z)|^2-1)}}{|z-f(z)|^2}$$
+			Ceci montre que $t$ est continue, et donc par suite, que $r$ est continue. Ainsi d'après la question précédente $f$ admet un point fixe.
+		\end{enumerate}
 	\end{enumerate}
 	
 	\subsection{Lemme de Hochshild \xens{5}}
