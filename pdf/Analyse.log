@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.12.4)  20 DEC 2026 19:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.12.4)  21 DEC 2026 16:17
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1131,12 +1131,12 @@ Package hyperref Info: Link coloring ON on input line 26.
 \openout4 = `Analyse.out'.
 
 \c@lstlisting=\count387
-<Minerve-Meduse.jpg, id=1898, 963.6pt x 755.82375pt>
+<Minerve-Meduse.jpg, id=1902, 963.6pt x 755.82375pt>
 File: Minerve-Meduse.jpg Graphic file (type jpg)
 <use Minerve-Meduse.jpg>
 Package pdftex.def Info: Minerve-Meduse.jpg  used on input line 42.
 (pdftex.def)             Requested size: 409.72125pt x 321.365pt.
-<lycee_dumont_urville-1-copie.jpg, id=1899, 488.82625pt x 190.7125pt>
+<lycee_dumont_urville-1-copie.jpg, id=1903, 488.82625pt x 190.7125pt>
 File: lycee_dumont_urville-1-copie.jpg Graphic file (type jpg)
 <use lycee_dumont_urville-1-copie.jpg>
 Package pdftex.def Info: lycee_dumont_urville-1-copie.jpg  used on input line 5
@@ -3238,189 +3238,201 @@ Underfull \hbox (badness 10000) in paragraph at lines 3879--3880
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\etoile' on input line 3906.
+(hyperref)                removing `\ccinp' on input line 3881.
+
+
+LaTeX Warning: Hyper reference `Point fixe de l'exponentielle complexe corrig√©
+' on page 105 undefined on input line 3882.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 3915.
+(hyperref)                removing `\xens' on input line 3893.
 
 [105]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 3929.
+(hyperref)                removing `\etoile' on input line 3921.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3930--3935
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\centraleponts' on input line 3930.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\centraleponts' on input line 3944.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3945--3950
 
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3942.
+(hyperref)                removing `math shift' on input line 3957.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@@underline' on input line 3942.
+(hyperref)                removing `\@@underline' on input line 3957.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\hbox' on input line 3942.
+(hyperref)                removing `\hbox' on input line 3957.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mathsurround' on input line 3942.
+(hyperref)                removing `\mathsurround' on input line 3957.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\z@' on input line 3942.
+(hyperref)                removing `\z@' on input line 3957.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3942.
+(hyperref)                removing `math shift' on input line 3957.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 3942.
+(hyperref)                removing `\centraleponts' on input line 3957.
 
 [106]
-Underfull \hbox (badness 10000) in paragraph at lines 3968--3973
+Underfull \hbox (badness 10000) in paragraph at lines 3983--3988
 
  []
 
 [107] [108]
 Chapitre X.
 
-Overfull \hbox (10.0pt too wide) in paragraph at lines 4010--4010
+Overfull \hbox (10.0pt too wide) in paragraph at lines 4025--4025
 [][][][][][][][][]  
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\telecom' on input line 4034.
+(hyperref)                removing `\telecom' on input line 4049.
 
 [109
 
 ]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\telecom' on input line 4064.
+(hyperref)                removing `\telecom' on input line 4079.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\xens' on input line 4074.
+(hyperref)                removing `\xens' on input line 4089.
 
 
-Overfull \hbox (30.39072pt too wide) in paragraph at lines 4107--4107
+Overfull \hbox (30.39072pt too wide) in paragraph at lines 4122--4122
 |[]\T1/cmr/bx/n/14.4 Etude asymp-to-tique des so-lu-tions d'une Èqua-tion dif-f
 È-ren-tielle  []
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 4107.
+(hyperref)                removing `\centraleponts' on input line 4122.
 
 [110]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 4121.
+(hyperref)                removing `math shift' on input line 4136.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\pi' on input line 4121.
+(hyperref)                removing `\pi' on input line 4136.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 4121.
+(hyperref)                removing `math shift' on input line 4136.
 
 [111]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 4166.
+(hyperref)                removing `\centraleponts' on input line 4181.
 
 Missing character: There is no 2 in font eusm7!
 [112]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ccinp' on input line 4236.
+(hyperref)                removing `\ccinp' on input line 4251.
 
 [113]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 4256.
+(hyperref)                removing `\centraleponts' on input line 4271.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 4261.
+(hyperref)                removing `\centraleponts' on input line 4276.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\xens' on input line 4278.
+(hyperref)                removing `\xens' on input line 4293.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 4290.
+(hyperref)                removing `\centraleponts' on input line 4305.
 
 [114] [115] [116
 
 ]
 Chapitre XI.
 
-Overfull \hbox (10.0pt too wide) in paragraph at lines 4317--4317
+Overfull \hbox (10.0pt too wide) in paragraph at lines 4332--4332
 [][][][][][][][][]  
  []
 
 
 LaTeX Warning: Hyper reference `Calcul de d√©riv√©es partielles corrig√©' on pa
-ge 117 undefined on input line 4319.
+ge 117 undefined on input line 4334.
 
 [117]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\etoile' on input line 4367.
+(hyperref)                removing `\etoile' on input line 4382.
 
 [118] [119]
-Underfull \hbox (badness 10000) in paragraph at lines 4503--4505
+Underfull \hbox (badness 10000) in paragraph at lines 4518--4520
 
  []
 
 [120] [121]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 4552.
+(hyperref)                removing `math shift' on input line 4567.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 4552.
+(hyperref)                removing `superscript' on input line 4567.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 4552.
+(hyperref)                removing `math shift' on input line 4567.
 
 [122] [123] [124]
 Chapitre XII.
 
-Overfull \hbox (10.0pt too wide) in paragraph at lines 4653--4653
+Overfull \hbox (10.0pt too wide) in paragraph at lines 4668--4668
 [][][][][][][][][]  
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\xens' on input line 4654.
+(hyperref)                removing `\xens' on input line 4669.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 4664.
+(hyperref)                removing `math shift' on input line 4679.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 4664.
+(hyperref)                removing `math shift' on input line 4679.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\xens' on input line 4664.
+(hyperref)                removing `\xens' on input line 4679.
 
 
-Overfull \hbox (6.4345pt too wide) in paragraph at lines 4679--4680
+Overfull \hbox (6.4345pt too wide) in paragraph at lines 4694--4695
 []\T1/cmr/m/n/10 Montrer qu'il existe une unique suite $\OT1/cmr/m/n/10 (\OML/c
 mm/m/it/10 q[]\OT1/cmr/m/n/10 )[]$ \T1/cmr/m/n/10 d'en-tiers na-tu-rels su-pÈ-r
 ieurs ou Ègaux ‡ $\OT1/cmr/m/n/10 2$ \T1/cmr/m/n/10 telle que $\OML/cmm/m/it/10
@@ -3429,54 +3441,58 @@ ieurs ou Ègaux ‡ $\OT1/cmr/m/n/10 2$ \T1/cmr/m/n/10 telle que $\OML/cmm/m/it/10
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 4687.
+(hyperref)                removing `\centraleponts' on input line 4702.
 
 [125
 
 ]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\centraleponts' on input line 4704.
+(hyperref)                removing `\centraleponts' on input line 4719.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\xens' on input line 4733.
 
 [126]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\xens' on input line 4760.
+(hyperref)                removing `\xens' on input line 4775.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\xens' on input line 4767.
+(hyperref)                removing `\xens' on input line 4782.
 
 [127] [128
 
 ]
 Chapitre XIII.
 
-Overfull \hbox (10.0pt too wide) in paragraph at lines 4780--4780
+Overfull \hbox (10.0pt too wide) in paragraph at lines 4795--4795
 [][][][][][][][][]  
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4790--4794
+Underfull \hbox (badness 10000) in paragraph at lines 4805--4809
 
  []
 
 
 LaTeX Warning: Hyper reference `Lemme de l'escalier' on page 129 undefined on i
-nput line 4797.
+nput line 4812.
 
 [129] [130]
-Underfull \hbox (badness 10000) in paragraph at lines 4843--4846
+Underfull \hbox (badness 10000) in paragraph at lines 4858--4861
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4852--4853
+Underfull \hbox (badness 10000) in paragraph at lines 4867--4868
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4854--4859
+Underfull \hbox (badness 10000) in paragraph at lines 4869--4874
 
  []
 
@@ -3484,81 +3500,81 @@ Underfull \hbox (badness 10000) in paragraph at lines 4854--4859
 Underfull \vbox (badness 3907) has occurred while \output is active []
 
  [131]
-Underfull \hbox (badness 10000) in paragraph at lines 4867--4868
+Underfull \hbox (badness 10000) in paragraph at lines 4882--4883
 
  []
 
 [132]
-Underfull \hbox (badness 10000) in paragraph at lines 4900--4902
+Underfull \hbox (badness 10000) in paragraph at lines 4915--4917
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4902--4912
+Underfull \hbox (badness 10000) in paragraph at lines 4917--4927
 
  []
 
 [133]
-Underfull \hbox (badness 10000) in paragraph at lines 4927--4928
+Underfull \hbox (badness 10000) in paragraph at lines 4942--4943
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4930--4931
+Underfull \hbox (badness 10000) in paragraph at lines 4945--4946
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4933--4939
+Underfull \hbox (badness 10000) in paragraph at lines 4948--4954
 
  []
 
 [134]
-Underfull \hbox (badness 10000) in paragraph at lines 4961--4963
+Underfull \hbox (badness 10000) in paragraph at lines 4976--4978
 
  []
 
 
 LaTeX Warning: Reference `Lemme de Cesaro' on page 135 undefined on input line 
-4970.
+4985.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4974--4975
+Underfull \hbox (badness 10000) in paragraph at lines 4989--4990
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4978--4980
+Underfull \hbox (badness 10000) in paragraph at lines 4993--4995
 
  []
 
 [135]
-Underfull \hbox (badness 10000) in paragraph at lines 4991--4992
+Underfull \hbox (badness 10000) in paragraph at lines 5006--5007
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4994--4995
+Underfull \hbox (badness 10000) in paragraph at lines 5009--5010
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4997--4998
+Underfull \hbox (badness 10000) in paragraph at lines 5012--5013
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5000--5001
+Underfull \hbox (badness 10000) in paragraph at lines 5015--5016
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5006--5010
+Underfull \hbox (badness 10000) in paragraph at lines 5021--5025
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5014--5015
+Underfull \hbox (badness 10000) in paragraph at lines 5029--5030
 
  []
 
@@ -3566,47 +3582,47 @@ Underfull \hbox (badness 10000) in paragraph at lines 5014--5015
 Underfull \vbox (badness 3954) has occurred while \output is active []
 
  [137]
-Underfull \hbox (badness 10000) in paragraph at lines 5074--5075
+Underfull \hbox (badness 10000) in paragraph at lines 5089--5090
 
  []
 
 [138]
-Underfull \hbox (badness 10000) in paragraph at lines 5091--5094
+Underfull \hbox (badness 10000) in paragraph at lines 5106--5109
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5097--5098
+Underfull \hbox (badness 10000) in paragraph at lines 5112--5113
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5104--5110
+Underfull \hbox (badness 10000) in paragraph at lines 5119--5125
 
  []
 
 [139]
-Underfull \hbox (badness 10000) in paragraph at lines 5114--5115
+Underfull \hbox (badness 10000) in paragraph at lines 5129--5130
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5116--5131
+Underfull \hbox (badness 10000) in paragraph at lines 5131--5146
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5116--5131
+Underfull \hbox (badness 10000) in paragraph at lines 5131--5146
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5141--5142
+Underfull \hbox (badness 10000) in paragraph at lines 5156--5157
 
  []
 
 [140]
-Overfull \hbox (21.17285pt too wide) in paragraph at lines 5148--5158
+Overfull \hbox (21.17285pt too wide) in paragraph at lines 5163--5173
 \T1/cmr/m/n/10 Montrons main-te-nant $\U/eus/m/n/10 P\OT1/cmr/m/n/10 (2\OML/cmm
 /m/it/10 n\OT1/cmr/m/n/10 )$\T1/cmr/m/n/10 . On se donne $\OT1/cmr/m/n/10 (\OML
 /cmm/m/it/10 x[]; [] ; x[]; y[]; [] ; y[]\OT1/cmr/m/n/10 ) \OMS/cmsy/m/n/10 2 \
@@ -3615,179 +3631,179 @@ OT1/cmr/m/n/10 (\U/msb/m/n/10 R[]\OT1/cmr/m/n/10 )[]$\T1/cmr/m/n/10 . En ap-pli
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5148--5158
+Underfull \hbox (badness 10000) in paragraph at lines 5163--5173
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5173--5174
+Underfull \hbox (badness 10000) in paragraph at lines 5188--5189
 
  []
 
 [141] [142]
 
 LaTeX Warning: Hyper reference `Nature d'une s√©rie (1)' on page 143 undefined 
-on input line 5226.
+on input line 5241.
 
 
 LaTeX Warning: Hyper reference `Nature d'une s√©rie (2)' on page 143 undefined 
-on input line 5238.
+on input line 5253.
 
 
 LaTeX Warning: Hyper reference `Nature d'une s√©rie (3)' on page 143 undefined 
-on input line 5251.
+on input line 5266.
 
 [143]
-Underfull \hbox (badness 10000) in paragraph at lines 5283--5288
+Underfull \hbox (badness 10000) in paragraph at lines 5298--5303
 
  []
 
 [144]
-Underfull \hbox (badness 10000) in paragraph at lines 5288--5298
+Underfull \hbox (badness 10000) in paragraph at lines 5303--5313
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5310--5312
+Underfull \hbox (badness 10000) in paragraph at lines 5325--5327
 
  []
 
 [145]
-Underfull \hbox (badness 10000) in paragraph at lines 5323--5326
+Underfull \hbox (badness 10000) in paragraph at lines 5338--5341
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5323--5326
+Underfull \hbox (badness 10000) in paragraph at lines 5338--5341
 
  []
 
 [146]
 
-LaTeX Warning: Command \` invalid in math mode on input line 5379.
+LaTeX Warning: Command \` invalid in math mode on input line 5394.
 
 Missing character: There is no Ë in font cmr7!
 [147]
-Underfull \hbox (badness 10000) in paragraph at lines 5391--5393
+Underfull \hbox (badness 10000) in paragraph at lines 5406--5408
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5419--5421
+Underfull \hbox (badness 10000) in paragraph at lines 5434--5436
 
  []
 
 [148]
-Underfull \hbox (badness 10000) in paragraph at lines 5435--5437
+Underfull \hbox (badness 10000) in paragraph at lines 5450--5452
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5452--5454
+Underfull \hbox (badness 10000) in paragraph at lines 5467--5469
 
  []
 
 [149]
-Underfull \hbox (badness 10000) in paragraph at lines 5465--5467
+Underfull \hbox (badness 10000) in paragraph at lines 5480--5482
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5478--5479
+Underfull \hbox (badness 10000) in paragraph at lines 5493--5494
 
  []
 
 [150]
-Underfull \hbox (badness 10000) in paragraph at lines 5511--5512
+Underfull \hbox (badness 10000) in paragraph at lines 5526--5527
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5517--5519
+Underfull \hbox (badness 10000) in paragraph at lines 5532--5534
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5529--5530
+Underfull \hbox (badness 10000) in paragraph at lines 5544--5545
 
  []
 
 [151]
 
-LaTeX Warning: Command \` invalid in math mode on input line 5557.
+LaTeX Warning: Command \` invalid in math mode on input line 5572.
 
 Missing character: There is no Ë in font cmr7!
 
-LaTeX Warning: Command \` invalid in math mode on input line 5561.
+LaTeX Warning: Command \` invalid in math mode on input line 5576.
 
 Missing character: There is no Ë in font cmr7!
 
-Underfull \hbox (badness 10000) in paragraph at lines 5556--5564
+Underfull \hbox (badness 10000) in paragraph at lines 5571--5579
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5567--5568
+Underfull \hbox (badness 10000) in paragraph at lines 5582--5583
 
  []
 
 [152]
-Underfull \hbox (badness 10000) in paragraph at lines 5594--5597
+Underfull \hbox (badness 10000) in paragraph at lines 5609--5612
 
  []
 
 [153] [154]
-Underfull \hbox (badness 10000) in paragraph at lines 5637--5638
+Underfull \hbox (badness 10000) in paragraph at lines 5652--5653
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5641--5642
+Underfull \hbox (badness 10000) in paragraph at lines 5656--5657
 
  []
 
 [155]
-Underfull \hbox (badness 10000) in paragraph at lines 5697--5699
+Underfull \hbox (badness 10000) in paragraph at lines 5712--5714
 
  []
 
 [156] [157]
-Underfull \hbox (badness 10000) in paragraph at lines 5735--5750
+Underfull \hbox (badness 10000) in paragraph at lines 5750--5765
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5753--5764
+Underfull \hbox (badness 10000) in paragraph at lines 5768--5779
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5753--5764
+Underfull \hbox (badness 10000) in paragraph at lines 5768--5779
 
  []
 
 [158]
-Underfull \hbox (badness 10000) in paragraph at lines 5780--5781
+Underfull \hbox (badness 10000) in paragraph at lines 5795--5796
 
  []
 
 [159]
-Underfull \hbox (badness 10000) in paragraph at lines 5786--5787
+Underfull \hbox (badness 10000) in paragraph at lines 5801--5802
 
  []
 
 [160]
-Underfull \hbox (badness 10000) in paragraph at lines 5829--5830
+Underfull \hbox (badness 10000) in paragraph at lines 5844--5845
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5860--5862
+Underfull \hbox (badness 10000) in paragraph at lines 5875--5877
 
  []
 
 [161]
-Overfull \hbox (4.3814pt too wide) in paragraph at lines 5871--5872
+Overfull \hbox (4.3814pt too wide) in paragraph at lines 5886--5887
 \T1/cmr/m/n/10 Ainsi d'aprËs le thÈo-rËme de trans-fert $\U/eus/m/n/10 C[]$\T1/
 cmr/m/n/10 , $\OML/cmm/m/it/10 I$ \T1/cmr/m/n/10 est $\U/eus/m/n/10 C[]$ \T1/cm
 r/m/n/10 sur $[]\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 a; b\OT1/cmr/m/n/10 ] = \U/ms
@@ -3798,121 +3814,121 @@ it/10 x\OT1/cmr/m/n/10 ) = [][] \OMS/cmsy/m/n/10 ^^@\OT1/cmr/m/n/10 2\OML/cmm/m
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5891--5892
+Underfull \hbox (badness 10000) in paragraph at lines 5906--5907
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5893--5909
+Underfull \hbox (badness 10000) in paragraph at lines 5908--5924
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5893--5909
+Underfull \hbox (badness 10000) in paragraph at lines 5908--5924
 
  []
 
 [162] [163]
-Underfull \hbox (badness 10000) in paragraph at lines 5939--5941
+Underfull \hbox (badness 10000) in paragraph at lines 5954--5956
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5961--5972
+Underfull \hbox (badness 10000) in paragraph at lines 5976--5987
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 5961--5972
+Underfull \hbox (badness 10000) in paragraph at lines 5976--5987
 
  []
 
 [164] [165]
-Underfull \hbox (badness 10000) in paragraph at lines 6018--6021
+Underfull \hbox (badness 10000) in paragraph at lines 6033--6036
 
  []
 
 [166]
-Underfull \hbox (badness 10000) in paragraph at lines 6036--6037
+Underfull \hbox (badness 10000) in paragraph at lines 6051--6052
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6040--6041
+Underfull \hbox (badness 10000) in paragraph at lines 6055--6056
 
  []
 
 
 LaTeX Warning: Hyper reference `Int√©grabilit√© des cosinus de polyn√¥mes' on p
-age 167 undefined on input line 6044.
+age 167 undefined on input line 6059.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6044--6045
+Underfull \hbox (badness 10000) in paragraph at lines 6059--6060
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6057--6058
+Underfull \hbox (badness 10000) in paragraph at lines 6072--6073
 
  []
 
 [167]
-Underfull \hbox (badness 10000) in paragraph at lines 6094--6095
+Underfull \hbox (badness 10000) in paragraph at lines 6109--6110
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6098--6099
+Underfull \hbox (badness 10000) in paragraph at lines 6113--6114
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6102--6103
+Underfull \hbox (badness 10000) in paragraph at lines 6117--6118
 
  []
 
 [168]
-Underfull \hbox (badness 10000) in paragraph at lines 6106--6107
+Underfull \hbox (badness 10000) in paragraph at lines 6121--6122
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6110--6111
+Underfull \hbox (badness 10000) in paragraph at lines 6125--6126
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6114--6115
+Underfull \hbox (badness 10000) in paragraph at lines 6129--6130
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6118--6119
+Underfull \hbox (badness 10000) in paragraph at lines 6133--6134
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6134--6135
+Underfull \hbox (badness 10000) in paragraph at lines 6149--6150
 
  []
 
 [169]
-Underfull \hbox (badness 10000) in paragraph at lines 6153--6155
+Underfull \hbox (badness 10000) in paragraph at lines 6168--6170
 
  []
 
 [170]
-Underfull \hbox (badness 10000) in paragraph at lines 6179--6181
+Underfull \hbox (badness 10000) in paragraph at lines 6194--6196
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6198--6208
+Underfull \hbox (badness 10000) in paragraph at lines 6213--6223
 
  []
 
 
-Overfull \hbox (7.83534pt too wide) in paragraph at lines 6198--6208
+Overfull \hbox (7.83534pt too wide) in paragraph at lines 6213--6223
 \OMS/cmsy/m/n/10 8\OML/cmm/m/it/10 k \OMS/cmsy/m/n/10 2 \U/stmry/m/n/10 J\OT1/c
 mr/m/n/10 1; \OML/cmm/m/it/10 n\U/stmry/m/n/10 K\OML/cmm/m/it/10 ;  ^^U[] \OT1/
 cmr/m/n/10 = [](\OML/cmm/m/it/10 t \OT1/cmr/m/n/10 + \OML/cmm/m/it/10 k\OT1/cmr
@@ -3921,49 +3937,49 @@ cmr/m/n/10 = [](\OML/cmm/m/it/10 t \OT1/cmr/m/n/10 + \OML/cmm/m/it/10 k\OT1/cmr
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6198--6208
+Underfull \hbox (badness 10000) in paragraph at lines 6213--6223
 
  []
 
 
-Overfull \hbox (35.31807pt too wide) in paragraph at lines 6198--6208
+Overfull \hbox (35.31807pt too wide) in paragraph at lines 6213--6223
 \T1/cmr/m/n/10 Or, $[] [][] [] [] []\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 A\OT1/cmr
 /m/n/10 ) [] [][] + [][][][][] + [] [][] [](\OML/cmm/m/it/10 k\OT1/cmr/m/n/10 )
 $ 
  []
 
 [171]
-Underfull \hbox (badness 10000) in paragraph at lines 6218--6219
+Underfull \hbox (badness 10000) in paragraph at lines 6233--6234
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6221--6222
+Underfull \hbox (badness 10000) in paragraph at lines 6236--6237
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6224--6225
+Underfull \hbox (badness 10000) in paragraph at lines 6239--6240
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6226--6227
+Underfull \hbox (badness 10000) in paragraph at lines 6241--6242
 
  []
 
 [172]
-Underfull \hbox (badness 10000) in paragraph at lines 6249--6250
+Underfull \hbox (badness 10000) in paragraph at lines 6264--6265
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6252--6256
+Underfull \hbox (badness 10000) in paragraph at lines 6267--6271
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6260--6262
+Underfull \hbox (badness 10000) in paragraph at lines 6275--6277
 
  []
 
@@ -3971,12 +3987,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 6260--6262
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [173]
-Underfull \hbox (badness 10000) in paragraph at lines 6277--6278
+Underfull \hbox (badness 10000) in paragraph at lines 6292--6293
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6277--6278
+Underfull \hbox (badness 10000) in paragraph at lines 6292--6293
 
  []
 
@@ -3984,171 +4000,171 @@ Underfull \hbox (badness 10000) in paragraph at lines 6277--6278
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [174]
-Underfull \hbox (badness 10000) in paragraph at lines 6303--6319
+Underfull \hbox (badness 10000) in paragraph at lines 6318--6334
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6303--6319
+Underfull \hbox (badness 10000) in paragraph at lines 6318--6334
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6303--6319
+Underfull \hbox (badness 10000) in paragraph at lines 6318--6334
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6323--6324
+Underfull \hbox (badness 10000) in paragraph at lines 6338--6339
 
  []
 
 [175]
-Underfull \hbox (badness 10000) in paragraph at lines 6327--6328
+Underfull \hbox (badness 10000) in paragraph at lines 6342--6343
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6331--6332
+Underfull \hbox (badness 10000) in paragraph at lines 6346--6347
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6335--6336
+Underfull \hbox (badness 10000) in paragraph at lines 6350--6351
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6339--6340
+Underfull \hbox (badness 10000) in paragraph at lines 6354--6355
 
  []
 
 [176]
-Underfull \hbox (badness 10000) in paragraph at lines 6378--6379
+Underfull \hbox (badness 10000) in paragraph at lines 6393--6394
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6382--6383
+Underfull \hbox (badness 10000) in paragraph at lines 6397--6398
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6385--6386
+Underfull \hbox (badness 10000) in paragraph at lines 6400--6401
 
  []
 
 [177] [178]
-Underfull \hbox (badness 10000) in paragraph at lines 6445--6447
+Underfull \hbox (badness 10000) in paragraph at lines 6460--6462
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6451--6453
+Underfull \hbox (badness 10000) in paragraph at lines 6466--6468
 
  []
 
 [179]
-Underfull \hbox (badness 10000) in paragraph at lines 6498--6499
+Underfull \hbox (badness 10000) in paragraph at lines 6513--6514
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6503--6505
+Underfull \hbox (badness 10000) in paragraph at lines 6518--6520
 
  []
 
-<trapeze.png, id=5290, 526.96875pt x 401.5pt>
+<trapeze.png, id=5300, 526.96875pt x 401.5pt>
 File: trapeze.png Graphic file (type png)
 <use trapeze.png>
-Package pdftex.def Info: trapeze.png  used on input line 6511.
+Package pdftex.def Info: trapeze.png  used on input line 6526.
 (pdftex.def)             Requested size: 307.2929pt x 234.13832pt.
 [180] [181 <./trapeze.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 6560--6564
+Underfull \hbox (badness 10000) in paragraph at lines 6575--6579
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6566--6567
+Underfull \hbox (badness 10000) in paragraph at lines 6581--6582
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6570--6571
+Underfull \hbox (badness 10000) in paragraph at lines 6585--6586
 
  []
 
 [182] [183]
-Underfull \hbox (badness 10000) in paragraph at lines 6577--6584
+Underfull \hbox (badness 10000) in paragraph at lines 6592--6599
 
  []
 
-LaTeX Font Info:    Trying to load font information for U+bbm on input line 659
-7.
+LaTeX Font Info:    Trying to load font information for U+bbm on input line 661
+2.
 (C:\Users\estev\AppData\Local\Programs\MiKTeX\tex/latex/bbm\ubbm.fd
 File: ubbm.fd 1999/03/15 V 1.2 Font definition for bbm font - TH
 ) [184]
-Underfull \hbox (badness 10000) in paragraph at lines 6607--6608
+Underfull \hbox (badness 10000) in paragraph at lines 6622--6623
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6611--6612
+Underfull \hbox (badness 10000) in paragraph at lines 6626--6627
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6636--6637
+Underfull \hbox (badness 10000) in paragraph at lines 6651--6652
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6646--6647
+Underfull \hbox (badness 10000) in paragraph at lines 6661--6662
 
  []
 
 [185]
-Underfull \hbox (badness 10000) in paragraph at lines 6648--6651
+Underfull \hbox (badness 10000) in paragraph at lines 6663--6666
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6670--6671
+Underfull \hbox (badness 10000) in paragraph at lines 6685--6686
 
  []
 
 [186]
-Underfull \hbox (badness 10000) in paragraph at lines 6693--6697
+Underfull \hbox (badness 10000) in paragraph at lines 6708--6712
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6701--6702
+Underfull \hbox (badness 10000) in paragraph at lines 6716--6717
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6724--6735
+Underfull \hbox (badness 10000) in paragraph at lines 6739--6750
 
  []
 
 [187]
-Underfull \hbox (badness 10000) in paragraph at lines 6779--6780
+Underfull \hbox (badness 10000) in paragraph at lines 6794--6795
 
  []
 
 [188]
-Underfull \hbox (badness 10000) in paragraph at lines 6795--6796
+Underfull \hbox (badness 10000) in paragraph at lines 6810--6811
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6821--6822
+Underfull \hbox (badness 10000) in paragraph at lines 6836--6837
 
  []
 
 [189]
-Overfull \hbox (8.28284pt too wide) in paragraph at lines 6844--6854
+Overfull \hbox (8.28284pt too wide) in paragraph at lines 6859--6869
 []\T1/cmr/m/n/10 On dÈ-duit de la for-mule d'ad-di-tion de $[] \OT1/cmr/m/n/10 
 : \OMS/cmsy/m/n/10 8\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 a; b\OT1/cmr/m/n/10 ) \OM
 S/cmsy/m/n/10 2 [][] \OML/cmm/m/it/10 ;  []\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 a\
@@ -4158,42 +4174,42 @@ T1/cmr/m/n/10 + \OML/cmm/m/it/10 b\OT1/cmr/m/n/10 ) = []$\T1/cmr/m/n/10 ,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6844--6854
+Underfull \hbox (badness 10000) in paragraph at lines 6859--6869
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6859--6860
+Underfull \hbox (badness 10000) in paragraph at lines 6874--6875
 
  []
 
 [190]
-Underfull \hbox (badness 10000) in paragraph at lines 6876--6877
+Underfull \hbox (badness 10000) in paragraph at lines 6891--6892
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6880--6881
+Underfull \hbox (badness 10000) in paragraph at lines 6895--6896
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6896--6898
+Underfull \hbox (badness 10000) in paragraph at lines 6911--6913
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6898--6913
+Underfull \hbox (badness 10000) in paragraph at lines 6913--6928
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6898--6913
+Underfull \hbox (badness 10000) in paragraph at lines 6913--6928
 
  []
 
 
-Overfull \hbox (7.14438pt too wide) in paragraph at lines 6898--6913
+Overfull \hbox (7.14438pt too wide) in paragraph at lines 6913--6928
 \OMS/cmsy/m/n/10 8\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x; y\OT1/cmr/m/n/10 ) \OMS/
 cmsy/m/n/10 2 \OML/cmm/m/it/10 I[];  f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 ^^Ux \O
 T1/cmr/m/n/10 + (1 \OMS/cmsy/m/n/10 ^^@ \OML/cmm/m/it/10 ^^U\OT1/cmr/m/n/10 )\O
@@ -4202,32 +4218,32 @@ L/cmm/m/it/10 f [] \OMS/cmsy/m/n/10 ^^T [] \OT1/cmr/m/n/10 = [] =
  []
 
 [191]
-Underfull \hbox (badness 10000) in paragraph at lines 6916--6917
+Underfull \hbox (badness 10000) in paragraph at lines 6931--6932
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6933--6934
+Underfull \hbox (badness 10000) in paragraph at lines 6948--6949
 
  []
 
 [192]
-Underfull \hbox (badness 10000) in paragraph at lines 6963--6964
+Underfull \hbox (badness 10000) in paragraph at lines 6978--6979
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6965--6969
+Underfull \hbox (badness 10000) in paragraph at lines 6980--6984
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6969--6974
+Underfull \hbox (badness 10000) in paragraph at lines 6984--6989
 
  []
 
 
-Overfull \hbox (7.00624pt too wide) in paragraph at lines 6979--6996
+Overfull \hbox (7.00624pt too wide) in paragraph at lines 6994--7011
 \OT1/cmr/m/n/10 ^^H(\OML/cmm/m/it/10 c[]\OT1/cmr/m/n/10 ) = \OML/cmm/m/it/10 ^^
 Uf\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 )\OML/cmm/m/it/10 c[] \OT1
 /cmr/m/n/10 + (1 \OMS/cmsy/m/n/10 ^^@ \OML/cmm/m/it/10 ^^U\OT1/cmr/m/n/10 )\OML
@@ -4241,12 +4257,12 @@ t/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 y\OT1/cmr/m/n/10 )[] +
  []
 
 [193]
-Underfull \hbox (badness 10000) in paragraph at lines 7004--7005
+Underfull \hbox (badness 10000) in paragraph at lines 7019--7020
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7018--7026
+Underfull \hbox (badness 10000) in paragraph at lines 7033--7041
 
  []
 
@@ -4254,87 +4270,87 @@ Underfull \hbox (badness 10000) in paragraph at lines 7018--7026
 Underfull \vbox (badness 5985) has occurred while \output is active []
 
  [194]
-Underfull \hbox (badness 10000) in paragraph at lines 7045--7046
+Underfull \hbox (badness 10000) in paragraph at lines 7060--7061
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7051--7056
+Underfull \hbox (badness 10000) in paragraph at lines 7066--7071
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7051--7056
+Underfull \hbox (badness 10000) in paragraph at lines 7066--7071
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7051--7056
+Underfull \hbox (badness 10000) in paragraph at lines 7066--7071
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7051--7056
+Underfull \hbox (badness 10000) in paragraph at lines 7066--7071
 
  []
 
 [195]
-Underfull \hbox (badness 10000) in paragraph at lines 7103--7104
+Underfull \hbox (badness 10000) in paragraph at lines 7118--7119
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7116--7117
+Underfull \hbox (badness 10000) in paragraph at lines 7131--7132
 
  []
 
 [196]
-Underfull \hbox (badness 10000) in paragraph at lines 7120--7121
+Underfull \hbox (badness 10000) in paragraph at lines 7135--7136
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7130--7138
+Underfull \hbox (badness 10000) in paragraph at lines 7145--7153
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7153--7154
+Underfull \hbox (badness 10000) in paragraph at lines 7168--7169
 
  []
 
 [197]
-Underfull \hbox (badness 10000) in paragraph at lines 7160--7161
+Underfull \hbox (badness 10000) in paragraph at lines 7175--7176
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7188--7189
+Underfull \hbox (badness 10000) in paragraph at lines 7203--7204
 
  []
 
 [198]
-Underfull \hbox (badness 10000) in paragraph at lines 7198--7200
+Underfull \hbox (badness 10000) in paragraph at lines 7213--7215
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7212--7213
+Underfull \hbox (badness 10000) in paragraph at lines 7227--7228
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7227--7229
+Underfull \hbox (badness 10000) in paragraph at lines 7242--7244
 
  []
 
 [199]
-Underfull \hbox (badness 10000) in paragraph at lines 7244--7245
+Underfull \hbox (badness 10000) in paragraph at lines 7259--7260
 
  []
 
 [200]
-Overfull \hbox (6.73367pt too wide) in paragraph at lines 7281--7286
+Overfull \hbox (6.73367pt too wide) in paragraph at lines 7296--7301
 \T1/cmr/m/n/10 D'aprËs le thÈo-rËme des bornes at-teintes $\OML/cmm/m/it/10 h$ 
 \T1/cmr/m/n/10 est bor-nÈe sur $\OT1/cmr/m/n/10 [\OMS/cmsy/m/n/10 ^^@\OT1/cmr/m
 /n/10 1\OML/cmm/m/it/10 ; \OT1/cmr/m/n/10 1]$ \T1/cmr/m/n/10 donc $\OML/cmm/m/i
@@ -4343,12 +4359,12 @@ t/10 H\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 t\OT1/cmr/m/n/10 ) = [] [] [][]\U/eus/m
  []
 
 [201]
-Underfull \hbox (badness 10000) in paragraph at lines 7344--7345
+Underfull \hbox (badness 10000) in paragraph at lines 7359--7360
 
  []
 
 [202]
-Overfull \hbox (1.47186pt too wide) in paragraph at lines 7371--7373
+Overfull \hbox (1.47186pt too wide) in paragraph at lines 7386--7388
 \T1/cmr/m/n/10 Si $\OML/cmm/m/it/10 P\OT1/cmr/m/n/10 (\U/msb/m/n/10 Z\OT1/cmr/m
 /n/10 ) \OMS/cmsy/m/n/10 ^^Z \U/msb/m/n/10 Z$ \T1/cmr/m/n/10 alors par rÈ-cur-r
 ence im-mÈ-diate $\OMS/cmsy/m/n/10 8\OML/cmm/m/it/10 k \OMS/cmsy/m/n/10 2 \U/st
@@ -4362,225 +4378,207 @@ mry/m/n/10 J\OT1/cmr/m/n/10 0; \OML/cmm/m/it/10 n\U/stmry/m/n/10 K\OML/cmm/m/it
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7377--7378
+Underfull \hbox (badness 10000) in paragraph at lines 7392--7393
 
  []
 
 [203]
-Underfull \hbox (badness 10000) in paragraph at lines 7405--7406
+Underfull \hbox (badness 10000) in paragraph at lines 7420--7421
 
  []
 
 [204]
-Underfull \hbox (badness 10000) in paragraph at lines 7432--7433
+Underfull \hbox (badness 10000) in paragraph at lines 7447--7448
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7451--7452
+Underfull \hbox (badness 10000) in paragraph at lines 7466--7467
 
  []
 
 [205]
-Underfull \hbox (badness 10000) in paragraph at lines 7465--7466
+Underfull \hbox (badness 10000) in paragraph at lines 7480--7481
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7469--7470
+Underfull \hbox (badness 10000) in paragraph at lines 7484--7485
 
  []
 
 [206]
-Underfull \hbox (badness 10000) in paragraph at lines 7518--7519
+Underfull \hbox (badness 10000) in paragraph at lines 7533--7534
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7522--7523
+Underfull \hbox (badness 10000) in paragraph at lines 7537--7538
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7526--7527
+Underfull \hbox (badness 10000) in paragraph at lines 7541--7542
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7530--7531
+Underfull \hbox (badness 10000) in paragraph at lines 7545--7546
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7534--7535
+Underfull \hbox (badness 10000) in paragraph at lines 7549--7550
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7538--7539
+Underfull \hbox (badness 10000) in paragraph at lines 7553--7554
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7542--7543
+Underfull \hbox (badness 10000) in paragraph at lines 7557--7558
 
  []
 
 [207]
-Underfull \hbox (badness 10000) in paragraph at lines 7563--7564
+Underfull \hbox (badness 10000) in paragraph at lines 7578--7579
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7567--7574
+Underfull \hbox (badness 10000) in paragraph at lines 7582--7589
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7577--7589
+Underfull \hbox (badness 10000) in paragraph at lines 7592--7604
 
  []
 
 [208]
-Underfull \hbox (badness 10000) in paragraph at lines 7600--7605
+Underfull \hbox (badness 10000) in paragraph at lines 7615--7620
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7600--7605
+Underfull \hbox (badness 10000) in paragraph at lines 7615--7620
 
  []
 
 [209]
-Underfull \hbox (badness 10000) in paragraph at lines 7616--7617
+Underfull \hbox (badness 10000) in paragraph at lines 7631--7632
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7631--7632
+Underfull \hbox (badness 10000) in paragraph at lines 7646--7647
 
  []
 
 [210]
 
 LaTeX Warning: Hyper reference `gausslucas' on page 211 undefined on input line
- 7656.
+ 7671.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7673--7683
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 7673--7683
+Underfull \hbox (badness 10000) in paragraph at lines 7688--7698
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7673--7683
+Underfull \hbox (badness 10000) in paragraph at lines 7688--7698
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7688--7698
 
  []
 
 [211]
-Underfull \hbox (badness 10000) in paragraph at lines 7683--7695
+Underfull \hbox (badness 10000) in paragraph at lines 7698--7710
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7683--7695
+Underfull \hbox (badness 10000) in paragraph at lines 7698--7710
 
  []
 
 
 LaTeX Warning: Hyper reference `polycommutecos' on page 212 undefined on input 
-line 7707.
+line 7722.
 
 [212]
-Underfull \hbox (badness 10000) in paragraph at lines 7748--7754
+Underfull \hbox (badness 10000) in paragraph at lines 7763--7769
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7748--7754
+Underfull \hbox (badness 10000) in paragraph at lines 7763--7769
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7748--7754
+Underfull \hbox (badness 10000) in paragraph at lines 7763--7769
 
  []
 
 [213]
-Underfull \hbox (badness 10000) in paragraph at lines 7770--7771
+Underfull \hbox (badness 10000) in paragraph at lines 7785--7786
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7794--7798
+Underfull \hbox (badness 10000) in paragraph at lines 7809--7813
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7799--7807
+Underfull \hbox (badness 10000) in paragraph at lines 7814--7822
 
  []
 
 [214]
-Underfull \hbox (badness 10000) in paragraph at lines 7819--7820
+Underfull \hbox (badness 10000) in paragraph at lines 7834--7835
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7823--7824
+Underfull \hbox (badness 10000) in paragraph at lines 7838--7839
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7837--7839
+Underfull \hbox (badness 10000) in paragraph at lines 7852--7854
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7839--7843
+Underfull \hbox (badness 10000) in paragraph at lines 7854--7858
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7843--7855
+Underfull \hbox (badness 10000) in paragraph at lines 7858--7870
 
  []
 
 [215]
-Underfull \hbox (badness 10000) in paragraph at lines 7868--7870
+Underfull \hbox (badness 10000) in paragraph at lines 7883--7885
 
  []
 
 [216]
-Underfull \hbox (badness 10000) in paragraph at lines 7909--7910
-
- []
-
-
-LaTeX Warning: Reference `Polyn√¥me r√©ciproque' on page 217 undefined on input
- line 7919.
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 7924--7925
 
  []
 
 
-Underfull \vbox (badness 1038) has occurred while \output is active []
-
- [217]
-Underfull \hbox (badness 10000) in paragraph at lines 7931--7932
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 7935--7936
-
- []
+LaTeX Warning: Reference `Polyn√¥me r√©ciproque' on page 217 undefined on input
+ line 7934.
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 7939--7940
@@ -4588,525 +4586,543 @@ Underfull \hbox (badness 10000) in paragraph at lines 7939--7940
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7943--7944
+Underfull \vbox (badness 1038) has occurred while \output is active []
+
+ [217]
+Underfull \hbox (badness 10000) in paragraph at lines 7946--7947
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7950--7951
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7954--7955
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7958--7959
 
  []
 
 [218]
-Underfull \hbox (badness 10000) in paragraph at lines 7962--7963
+Underfull \hbox (badness 10000) in paragraph at lines 7977--7978
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7974--7975
+Underfull \hbox (badness 10000) in paragraph at lines 7989--7990
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7984--7985
+Underfull \hbox (badness 10000) in paragraph at lines 7999--8000
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 7990--7992
+Underfull \hbox (badness 10000) in paragraph at lines 8005--8007
 
  []
 
 [219]
-Underfull \hbox (badness 10000) in paragraph at lines 7997--7998
+Underfull \hbox (badness 10000) in paragraph at lines 8012--8013
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8004--8006
+Underfull \hbox (badness 10000) in paragraph at lines 8019--8021
 
  []
 
 
 LaTeX Warning: Hyper reference `polyrecip' on page 220 undefined on input line 
-8012.
+8027.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8012--8013
+Underfull \hbox (badness 10000) in paragraph at lines 8027--8028
 
  []
 
 [220]
-Underfull \hbox (badness 10000) in paragraph at lines 8038--8039
+Underfull \hbox (badness 10000) in paragraph at lines 8053--8054
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8040--8047
+Underfull \hbox (badness 10000) in paragraph at lines 8055--8062
 
  []
 
 [221]
-Underfull \hbox (badness 10000) in paragraph at lines 8068--8069
+Underfull \hbox (badness 10000) in paragraph at lines 8083--8084
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8084--8085
+Underfull \hbox (badness 10000) in paragraph at lines 8099--8100
 
  []
 
 [222]
-Underfull \hbox (badness 10000) in paragraph at lines 8107--8114
+Underfull \hbox (badness 10000) in paragraph at lines 8122--8129
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8107--8114
+Underfull \hbox (badness 10000) in paragraph at lines 8122--8129
 
  []
 
 [223]
-Underfull \hbox (badness 10000) in paragraph at lines 8121--8122
+Underfull \hbox (badness 10000) in paragraph at lines 8136--8137
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8137--8139
+Underfull \hbox (badness 10000) in paragraph at lines 8152--8154
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8143--8149
+Underfull \hbox (badness 10000) in paragraph at lines 8158--8164
 
  []
 
 [224]
-Underfull \hbox (badness 10000) in paragraph at lines 8169--8170
+Underfull \hbox (badness 10000) in paragraph at lines 8184--8185
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8173--8175
+Underfull \hbox (badness 10000) in paragraph at lines 8188--8190
 
  []
 
 [225]
-Underfull \hbox (badness 10000) in paragraph at lines 8194--8204
+Underfull \hbox (badness 10000) in paragraph at lines 8209--8219
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8194--8204
+Underfull \hbox (badness 10000) in paragraph at lines 8209--8219
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8194--8204
+Underfull \hbox (badness 10000) in paragraph at lines 8209--8219
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8194--8204
+Underfull \hbox (badness 10000) in paragraph at lines 8209--8219
 
  []
 
 [226]
-Underfull \hbox (badness 10000) in paragraph at lines 8209--8225
+Underfull \hbox (badness 10000) in paragraph at lines 8224--8240
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8209--8225
+Underfull \hbox (badness 10000) in paragraph at lines 8224--8240
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8265--8268
+Underfull \hbox (badness 10000) in paragraph at lines 8280--8283
 
  []
 
 [227]
-Underfull \hbox (badness 10000) in paragraph at lines 8271--8272
+Underfull \hbox (badness 10000) in paragraph at lines 8286--8287
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8281--8283
+Underfull \hbox (badness 10000) in paragraph at lines 8296--8298
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8283--8284
+Underfull \hbox (badness 10000) in paragraph at lines 8298--8299
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8291--8292
+Underfull \hbox (badness 10000) in paragraph at lines 8306--8307
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8297--8299
+Underfull \hbox (badness 10000) in paragraph at lines 8312--8314
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8302--8304
+Underfull \hbox (badness 10000) in paragraph at lines 8317--8319
 
  []
 
 [228]
-Underfull \hbox (badness 10000) in paragraph at lines 8310--8311
+Underfull \hbox (badness 10000) in paragraph at lines 8325--8326
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8318--8319
+Underfull \hbox (badness 10000) in paragraph at lines 8333--8334
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8347--8348
+Underfull \hbox (badness 10000) in paragraph at lines 8362--8363
 
  []
 
 [229]
-Underfull \hbox (badness 10000) in paragraph at lines 8349--8355
+Underfull \hbox (badness 10000) in paragraph at lines 8364--8370
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8359--8360
+Underfull \hbox (badness 10000) in paragraph at lines 8374--8375
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8372--8374
+Underfull \hbox (badness 10000) in paragraph at lines 8387--8389
 
  []
 
 [230]
-Underfull \hbox (badness 10000) in paragraph at lines 8424--8425
+Underfull \hbox (badness 10000) in paragraph at lines 8439--8440
 
  []
 
 [231]
-Underfull \hbox (badness 10000) in paragraph at lines 8434--8435
+Underfull \hbox (badness 10000) in paragraph at lines 8449--8450
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8467--8468
+Underfull \hbox (badness 10000) in paragraph at lines 8482--8483
 
  []
 
 [232]
-Underfull \hbox (badness 10000) in paragraph at lines 8470--8472
+Underfull \hbox (badness 10000) in paragraph at lines 8485--8487
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8478--8479
+Underfull \hbox (badness 10000) in paragraph at lines 8493--8494
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8479--8481
+Underfull \hbox (badness 10000) in paragraph at lines 8494--8496
 
  []
 
 [233]
-Underfull \hbox (badness 10000) in paragraph at lines 8517--8518
+Underfull \hbox (badness 10000) in paragraph at lines 8532--8533
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8521--8522
+Underfull \hbox (badness 10000) in paragraph at lines 8536--8537
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8531--8533
+Underfull \hbox (badness 10000) in paragraph at lines 8546--8548
 
  []
 
 [234]
-Underfull \hbox (badness 10000) in paragraph at lines 8553--8554
+Underfull \hbox (badness 10000) in paragraph at lines 8568--8569
 
  []
 
 [235]
-Underfull \hbox (badness 10000) in paragraph at lines 8591--8592
+Underfull \hbox (badness 10000) in paragraph at lines 8606--8607
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8593--8595
+Underfull \hbox (badness 10000) in paragraph at lines 8608--8610
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8596--8597
+Underfull \hbox (badness 10000) in paragraph at lines 8611--8612
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8608--8609
+Underfull \hbox (badness 10000) in paragraph at lines 8623--8624
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8630--8631
+Underfull \hbox (badness 10000) in paragraph at lines 8645--8646
 
  []
 
 [236]
-Underfull \hbox (badness 10000) in paragraph at lines 8644--8645
+Underfull \hbox (badness 10000) in paragraph at lines 8659--8660
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8662--8663
+Underfull \hbox (badness 10000) in paragraph at lines 8677--8678
 
  []
 
 [237]
-Underfull \hbox (badness 10000) in paragraph at lines 8672--8677
+Underfull \hbox (badness 10000) in paragraph at lines 8687--8692
 
  []
 
 [238]
-Underfull \hbox (badness 10000) in paragraph at lines 8717--8718
+Underfull \hbox (badness 10000) in paragraph at lines 8732--8733
 
  []
 
 [239] [240]
-Underfull \hbox (badness 10000) in paragraph at lines 8780--8782
+Underfull \hbox (badness 10000) in paragraph at lines 8795--8797
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8801--8803
+Underfull \hbox (badness 10000) in paragraph at lines 8816--8818
 
  []
 
 [241]
-Underfull \hbox (badness 10000) in paragraph at lines 8824--8825
+Underfull \hbox (badness 10000) in paragraph at lines 8839--8840
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8838--8840
+Underfull \hbox (badness 10000) in paragraph at lines 8853--8855
 
  []
 
 [242]
-Underfull \hbox (badness 10000) in paragraph at lines 8863--8865
+Underfull \hbox (badness 10000) in paragraph at lines 8878--8880
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8881--8882
+Underfull \hbox (badness 10000) in paragraph at lines 8896--8897
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8883--8885
+Underfull \hbox (badness 10000) in paragraph at lines 8898--8900
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8886--8887
+Underfull \hbox (badness 10000) in paragraph at lines 8901--8902
 
  []
 
 [243]
-Underfull \hbox (badness 10000) in paragraph at lines 8892--8893
+Underfull \hbox (badness 10000) in paragraph at lines 8907--8908
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8909--8910
+Underfull \hbox (badness 10000) in paragraph at lines 8924--8925
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8912--8915
+Underfull \hbox (badness 10000) in paragraph at lines 8927--8930
 
  []
 
 [244]
 
-LaTeX Warning: Command \o invalid in math mode on input line 8944.
+LaTeX Warning: Command \o invalid in math mode on input line 8959.
 
 Missing character: There is no ¯ in font cmr10!
 
-Underfull \hbox (badness 10000) in paragraph at lines 8951--8952
+Underfull \hbox (badness 10000) in paragraph at lines 8966--8967
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8954--8955
+Underfull \hbox (badness 10000) in paragraph at lines 8969--8970
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8956--8957
+Underfull \hbox (badness 10000) in paragraph at lines 8971--8972
 
  []
 
 [245]
-Underfull \hbox (badness 10000) in paragraph at lines 8958--8959
+Underfull \hbox (badness 10000) in paragraph at lines 8973--8974
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8962--8963
+Underfull \hbox (badness 10000) in paragraph at lines 8977--8978
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 8964--8968
+Underfull \hbox (badness 10000) in paragraph at lines 8979--8983
 
  []
 
 [246]
-Underfull \hbox (badness 10000) in paragraph at lines 9004--9005
+Underfull \hbox (badness 10000) in paragraph at lines 9019--9020
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9008--9009
+Underfull \hbox (badness 10000) in paragraph at lines 9023--9024
 
  []
 
 [247]
-Underfull \hbox (badness 10000) in paragraph at lines 9024--9025
+Underfull \hbox (badness 10000) in paragraph at lines 9039--9040
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9028--9029
+Underfull \hbox (badness 10000) in paragraph at lines 9043--9044
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9032--9043
+Underfull \hbox (badness 10000) in paragraph at lines 9047--9058
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9032--9043
+Underfull \hbox (badness 10000) in paragraph at lines 9047--9058
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9047--9057
+Underfull \hbox (badness 10000) in paragraph at lines 9062--9072
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9047--9057
+Underfull \hbox (badness 10000) in paragraph at lines 9062--9072
 
  []
 
 [248]
-Underfull \hbox (badness 10000) in paragraph at lines 9063--9065
+Underfull \hbox (badness 10000) in paragraph at lines 9078--9080
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9076--9077
+Underfull \hbox (badness 10000) in paragraph at lines 9091--9092
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9080--9081
+Underfull \hbox (badness 10000) in paragraph at lines 9095--9096
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9084--9085
+Underfull \hbox (badness 10000) in paragraph at lines 9099--9100
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9088--9089
+Underfull \hbox (badness 10000) in paragraph at lines 9103--9104
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9092--9093
+Underfull \hbox (badness 10000) in paragraph at lines 9107--9108
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9096--9097
+Underfull \hbox (badness 10000) in paragraph at lines 9111--9112
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9100--9101
+Underfull \hbox (badness 10000) in paragraph at lines 9115--9116
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9104--9105
+Underfull \hbox (badness 10000) in paragraph at lines 9119--9120
 
  []
 
 [249]
 
-LaTeX Warning: Command \` invalid in math mode on input line 9109.
+LaTeX Warning: Command \` invalid in math mode on input line 9124.
 
 Missing character: There is no Ë in font cmr7!
 
 LaTeX Warning: Reference `Lemme des compacts embo√Æt√©s' on page 250 undefined 
-on input line 9120.
+on input line 9135.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9106--9123
+Underfull \hbox (badness 10000) in paragraph at lines 9121--9138
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9143--9144
+Underfull \hbox (badness 10000) in paragraph at lines 9158--9159
 
  []
 
 [250]
-Underfull \hbox (badness 10000) in paragraph at lines 9159--9160
+Underfull \hbox (badness 10000) in paragraph at lines 9174--9175
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9163--9164
+Underfull \hbox (badness 10000) in paragraph at lines 9178--9179
 
  []
 
 [251]
-Underfull \hbox (badness 10000) in paragraph at lines 9212--9213
+Underfull \hbox (badness 10000) in paragraph at lines 9227--9228
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9216--9220
+Underfull \hbox (badness 10000) in paragraph at lines 9231--9235
 
  []
 
 [252]
-Underfull \hbox (badness 10000) in paragraph at lines 9240--9241
+Underfull \hbox (badness 10000) in paragraph at lines 9255--9256
 
  []
 
 [253]
-Underfull \hbox (badness 10000) in paragraph at lines 9269--9274
+Underfull \hbox (badness 10000) in paragraph at lines 9284--9289
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9278--9279
+Underfull \hbox (badness 10000) in paragraph at lines 9293--9294
 
  []
 
 [254]
-Overfull \hbox (8.00706pt too wide) in paragraph at lines 9300--9306
+Overfull \hbox (8.00706pt too wide) in paragraph at lines 9315--9321
 \T1/cmr/m/n/10 Ceci Ètant vrai pour tout $\OML/cmm/m/it/10 x \OMS/cmsy/m/n/10 2
  \OT1/cmr/m/n/10 [0\OML/cmm/m/it/10 ; \OT1/cmr/m/n/10 1]\OML/cmm/m/it/10 ;  \OM
 S/cmsy/m/n/10 j\OML/cmm/m/it/10 u[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f\OT1/cmr/
@@ -5119,13 +5135,13 @@ n/10 ^^@ \OT1/cmr/m/n/10 2\OML/cmm/m/it/10 e[]u[]\OT1/cmr/m/n/10 (\OML/cmm/m/it
  []
 
 
-Overfull \hbox (57.96939pt too wide) in paragraph at lines 9300--9306
+Overfull \hbox (57.96939pt too wide) in paragraph at lines 9315--9321
 \T1/cmr/m/n/10 Or $[][][] \OT1/cmr/m/n/10 = [][] = 1\OML/cmm/m/it/10 ;  [][][] 
 \OT1/cmr/m/n/10 = [][] = 0$ \T1/cmr/m/n/10 et $[][][] \OT1/cmr/m/n/10 =
  []
 
 
-Overfull \hbox (22.77924pt too wide) in paragraph at lines 9306--9316
+Overfull \hbox (22.77924pt too wide) in paragraph at lines 9321--9331
 \T1/cmr/m/n/10 On en dÈ-duit que $\OML/cmm/m/it/10 B[]\OT1/cmr/m/n/10 (\OML/cmm
 /m/it/10 e[]\OT1/cmr/m/n/10 ) = \OML/cmm/m/it/10 e[]$ \T1/cmr/m/n/10 et $\OML/c
 mm/m/it/10 B[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 e[]\OT1/cmr/m/n/10 ) = \OML/cmm
@@ -5135,17 +5151,17 @@ Puis $[][] \OT1/cmr/m/n/10 =
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9320--9321
+Underfull \hbox (badness 10000) in paragraph at lines 9335--9336
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9329--9334
+Underfull \hbox (badness 10000) in paragraph at lines 9344--9349
 
  []
 
 [255]
-Underfull \hbox (badness 10000) in paragraph at lines 9377--9379
+Underfull \hbox (badness 10000) in paragraph at lines 9392--9394
 
  []
 
@@ -5153,12 +5169,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 9377--9379
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [256]
-Underfull \hbox (badness 10000) in paragraph at lines 9387--9396
+Underfull \hbox (badness 10000) in paragraph at lines 9402--9411
 
  []
 
 [257]
-Overfull \hbox (11.57175pt too wide) in paragraph at lines 9410--9417
+Overfull \hbox (11.57175pt too wide) in paragraph at lines 9425--9432
 \T1/cmr/m/n/10 Alors $\OML/cmm/m/it/10 g; h \OMS/cmsy/m/n/10 2 \U/eus/m/n/10 C[
 ]\OT1/cmr/m/n/10 (\U/msb/m/n/10 R\OT1/cmr/m/n/10 )$\T1/cmr/m/n/10 . En ef-fet e
 lles sont conti-nues par dÈ-fi-ni-tion et $\OMS/cmsy/m/n/10 8\OML/cmm/m/it/10 x
@@ -5169,37 +5185,37 @@ m/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 )  =[]\OMS/cmsy/m
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9421--9422
+Underfull \hbox (badness 10000) in paragraph at lines 9436--9437
 
  []
 
 [258] [259]
-Underfull \hbox (badness 10000) in paragraph at lines 9458--9464
+Underfull \hbox (badness 10000) in paragraph at lines 9473--9479
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9468--9469
+Underfull \hbox (badness 10000) in paragraph at lines 9483--9484
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9490--9492
+Underfull \hbox (badness 10000) in paragraph at lines 9505--9507
 
  []
 
 [260]
-Underfull \hbox (badness 10000) in paragraph at lines 9527--9529
+Underfull \hbox (badness 10000) in paragraph at lines 9542--9544
 
  []
 
 [261]
-Underfull \hbox (badness 10000) in paragraph at lines 9531--9532
+Underfull \hbox (badness 10000) in paragraph at lines 9546--9547
 
  []
 
 
-Overfull \hbox (16.55428pt too wide) detected at line 9539
+Overfull \hbox (16.55428pt too wide) detected at line 9554
 \OT1/cmr/m/n/10 (1 \OMS/cmsy/m/n/10 ^^@ \OML/cmm/m/it/10 x\OT1/cmr/m/n/10 )\OML
 /cmm/m/it/10 f[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) = (\OML/cm
 m/m/it/10 p \OT1/cmr/m/n/10 + 1) [] []\OML/cmm/m/it/10 x[] \OMS/cmsy/m/n/10 ^^@
@@ -5209,107 +5225,107 @@ t/10 p \OT1/cmr/m/n/10 + 1) [] [] \OML/cmm/m/it/10 x[]
  []
 
 [262]
-Underfull \hbox (badness 10000) in paragraph at lines 9564--9567
+Underfull \hbox (badness 10000) in paragraph at lines 9579--9582
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9575--9576
+Underfull \hbox (badness 10000) in paragraph at lines 9590--9591
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9577--9579
+Underfull \hbox (badness 10000) in paragraph at lines 9592--9594
 
  []
 
 [263]
-Underfull \hbox (badness 10000) in paragraph at lines 9598--9599
+Underfull \hbox (badness 10000) in paragraph at lines 9613--9614
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9602--9603
+Underfull \hbox (badness 10000) in paragraph at lines 9617--9618
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9606--9607
+Underfull \hbox (badness 10000) in paragraph at lines 9621--9622
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9610--9611
+Underfull \hbox (badness 10000) in paragraph at lines 9625--9626
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9614--9615
+Underfull \hbox (badness 10000) in paragraph at lines 9629--9630
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9622--9623
+Underfull \hbox (badness 10000) in paragraph at lines 9637--9638
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9626--9627
+Underfull \hbox (badness 10000) in paragraph at lines 9641--9642
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9630--9631
+Underfull \hbox (badness 10000) in paragraph at lines 9645--9646
 
  []
 
 [264]
-Underfull \hbox (badness 10000) in paragraph at lines 9634--9635
+Underfull \hbox (badness 10000) in paragraph at lines 9649--9650
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9638--9639
+Underfull \hbox (badness 10000) in paragraph at lines 9653--9654
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9642--9643
+Underfull \hbox (badness 10000) in paragraph at lines 9657--9658
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9650--9651
+Underfull \hbox (badness 10000) in paragraph at lines 9665--9666
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9654--9655
+Underfull \hbox (badness 10000) in paragraph at lines 9669--9670
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9658--9659
+Underfull \hbox (badness 10000) in paragraph at lines 9673--9674
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9662--9663
+Underfull \hbox (badness 10000) in paragraph at lines 9677--9678
 
  []
 
 [265] [266]
-Underfull \hbox (badness 10000) in paragraph at lines 9720--9721
+Underfull \hbox (badness 10000) in paragraph at lines 9735--9736
 
  []
 
 [267]
-Underfull \hbox (badness 10000) in paragraph at lines 9752--9754
+Underfull \hbox (badness 10000) in paragraph at lines 9767--9769
 
  []
 
 [268]
-Overfull \hbox (1.78352pt too wide) in paragraph at lines 9780--9785
+Overfull \hbox (1.78352pt too wide) in paragraph at lines 9795--9800
 \T1/cmr/m/n/10 Tout d'abord c'est bien une par-tie de $\OML/cmm/m/it/10 `[]$ \T
 1/cmr/m/n/10 puis-qu'une suite conver-gente est bor-nÈe. En-suite, don-nons nou
 s $\OT1/cmr/m/n/10 ((\OML/cmm/m/it/10 u[]\OT1/cmr/m/n/10 )[])[] \OMS/cmsy/m/n/1
@@ -5317,116 +5333,116 @@ s $\OT1/cmr/m/n/10 ((\OML/cmm/m/it/10 u[]\OT1/cmr/m/n/10 )[])[] \OMS/cmsy/m/n/1
  []
 
 [269]
-Underfull \hbox (badness 10000) in paragraph at lines 9801--9813
+Underfull \hbox (badness 10000) in paragraph at lines 9816--9828
 
  []
 
 [270]
-Underfull \hbox (badness 10000) in paragraph at lines 9832--9833
+Underfull \hbox (badness 10000) in paragraph at lines 9847--9848
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9849--9850
+Underfull \hbox (badness 10000) in paragraph at lines 9864--9865
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9862--9863
+Underfull \hbox (badness 10000) in paragraph at lines 9877--9878
 
  []
 
 
 LaTeX Warning: Reference `R est complet' on page 271 undefined on input line 98
-78.
+93.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9868--9879
+Underfull \hbox (badness 10000) in paragraph at lines 9883--9894
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9868--9879
+Underfull \hbox (badness 10000) in paragraph at lines 9883--9894
 
  []
 
 [271]
-Underfull \hbox (badness 10000) in paragraph at lines 9888--9889
+Underfull \hbox (badness 10000) in paragraph at lines 9903--9904
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9910--9911
+Underfull \hbox (badness 10000) in paragraph at lines 9925--9926
 
  []
 
 [272]
-Underfull \hbox (badness 10000) in paragraph at lines 9929--9930
+Underfull \hbox (badness 10000) in paragraph at lines 9944--9945
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9939--9961
+Underfull \hbox (badness 10000) in paragraph at lines 9954--9976
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9939--9961
+Underfull \hbox (badness 10000) in paragraph at lines 9954--9976
 
  []
 
 [273]
-Underfull \hbox (badness 10000) in paragraph at lines 9965--9966
+Underfull \hbox (badness 10000) in paragraph at lines 9980--9981
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9967--9969
+Underfull \hbox (badness 10000) in paragraph at lines 9982--9984
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9969--9973
+Underfull \hbox (badness 10000) in paragraph at lines 9984--9988
 
  []
 
 [274]
-Underfull \hbox (badness 10000) in paragraph at lines 10027--10028
+Underfull \hbox (badness 10000) in paragraph at lines 10042--10043
 
  []
 
 [275]
-Underfull \hbox (badness 10000) in paragraph at lines 10049--10050
+Underfull \hbox (badness 10000) in paragraph at lines 10064--10065
 
  []
 
 [276]
-Underfull \hbox (badness 10000) in paragraph at lines 10067--10068
+Underfull \hbox (badness 10000) in paragraph at lines 10082--10083
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10082--10101
+Underfull \hbox (badness 10000) in paragraph at lines 10097--10116
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10082--10101
+Underfull \hbox (badness 10000) in paragraph at lines 10097--10116
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10082--10101
+Underfull \hbox (badness 10000) in paragraph at lines 10097--10116
 
  []
 
 [277]
-Underfull \hbox (badness 10000) in paragraph at lines 10104--10113
+Underfull \hbox (badness 10000) in paragraph at lines 10119--10128
 
  []
 
 
-Overfull \hbox (2.33768pt too wide) in paragraph at lines 10113--10115
+Overfull \hbox (2.33768pt too wide) in paragraph at lines 10128--10130
 \U/msb/m/n/10 N[]\OML/cmm/m/it/10 ;  [][] \OMS/cmsy/m/n/10 ^^T [][] \OT1/cmr/m/
 n/10 + [][] [] 0$\T1/cmr/m/n/10 . Au-tre-ment dit $[]\OML/cmm/m/it/10 y[] \OT1/
 cmr/m/n/10 = \OML/cmm/m/it/10 x$\T1/cmr/m/n/10 . Pour-tant $\OT1/cmr/m/n/10 (\O
@@ -5434,37 +5450,37 @@ ML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 y[]\OT1/cmr/m/n/10 ))[]$
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10119--10127
+Underfull \hbox (badness 10000) in paragraph at lines 10134--10142
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10130--10131
+Underfull \hbox (badness 10000) in paragraph at lines 10145--10146
 
  []
 
 [278]
-Underfull \hbox (badness 10000) in paragraph at lines 10142--10154
+Underfull \hbox (badness 10000) in paragraph at lines 10157--10169
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10142--10154
+Underfull \hbox (badness 10000) in paragraph at lines 10157--10169
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10161--10163
+Underfull \hbox (badness 10000) in paragraph at lines 10176--10178
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10173--10174
+Underfull \hbox (badness 10000) in paragraph at lines 10188--10189
 
  []
 
 [279]
-Underfull \hbox (badness 10000) in paragraph at lines 10176--10196
+Underfull \hbox (badness 10000) in paragraph at lines 10191--10211
 
  []
 
@@ -5472,67 +5488,52 @@ Underfull \hbox (badness 10000) in paragraph at lines 10176--10196
 Underfull \vbox (badness 2460) has occurred while \output is active []
 
  [280]
-Underfull \hbox (badness 10000) in paragraph at lines 10256--10257
+Underfull \hbox (badness 10000) in paragraph at lines 10271--10272
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10260--10261
+Underfull \hbox (badness 10000) in paragraph at lines 10275--10276
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10264--10265
+Underfull \hbox (badness 10000) in paragraph at lines 10279--10280
 
  []
 
 [281]
-Underfull \hbox (badness 10000) in paragraph at lines 10268--10269
+Underfull \hbox (badness 10000) in paragraph at lines 10283--10284
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10272--10273
+Underfull \hbox (badness 10000) in paragraph at lines 10287--10288
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10276--10277
+Underfull \hbox (badness 10000) in paragraph at lines 10291--10292
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10280--10281
+Underfull \hbox (badness 10000) in paragraph at lines 10295--10296
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10294--10295
+Underfull \hbox (badness 10000) in paragraph at lines 10309--10310
 
  []
 
 [282]
-Underfull \hbox (badness 10000) in paragraph at lines 10330--10339
+Underfull \hbox (badness 10000) in paragraph at lines 10345--10354
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10339--10343
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 10346--10347
-
- []
-
-[283]
-Underfull \hbox (badness 10000) in paragraph at lines 10349--10350
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 10353--10354
+Underfull \hbox (badness 10000) in paragraph at lines 10354--10358
 
  []
 
@@ -5541,43 +5542,58 @@ Underfull \hbox (badness 10000) in paragraph at lines 10361--10362
 
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 10365--10366
+[283]
+Underfull \hbox (badness 10000) in paragraph at lines 10364--10365
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10369--10380
+Underfull \hbox (badness 10000) in paragraph at lines 10368--10369
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10376--10377
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10380--10381
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10384--10395
 
  []
 
 [284]
-Underfull \hbox (badness 10000) in paragraph at lines 10403--10415
+Underfull \hbox (badness 10000) in paragraph at lines 10418--10430
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10403--10415
+Underfull \hbox (badness 10000) in paragraph at lines 10418--10430
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10437--10444
+Underfull \hbox (badness 10000) in paragraph at lines 10452--10459
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10437--10444
+Underfull \hbox (badness 10000) in paragraph at lines 10452--10459
 
  []
 
 [285]
-Underfull \hbox (badness 10000) in paragraph at lines 10450--10451
+Underfull \hbox (badness 10000) in paragraph at lines 10465--10466
 
  []
 
 [286]
-Overfull \hbox (45.27078pt too wide) in paragraph at lines 10463--10471
+Overfull \hbox (45.27078pt too wide) in paragraph at lines 10478--10486
 \T1/cmr/m/n/10 On peut dÈj‡ re-mar-quer que si $\OML/cmm/m/it/10 a; a[] \OMS/cm
 sy/m/n/10 2 \OML/cmm/m/it/10 A$ \T1/cmr/m/n/10 alors par convexitÈ l'arc de cer
 cle formÈ par $[]$ et $[]$ est $\OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 e[];  t \OMS
@@ -5585,22 +5601,22 @@ cle formÈ par $[]$ et $[]$ est $\OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 e[];  t \OMS
  []
 
 [287]
-Underfull \hbox (badness 10000) in paragraph at lines 10513--10520
+Underfull \hbox (badness 10000) in paragraph at lines 10528--10535
 
  []
 
 [288]
-Underfull \hbox (badness 10000) in paragraph at lines 10556--10557
+Underfull \hbox (badness 10000) in paragraph at lines 10571--10572
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10560--10561
+Underfull \hbox (badness 10000) in paragraph at lines 10575--10576
 
  []
 
 [289]
-Overfull \hbox (0.41145pt too wide) in paragraph at lines 10565--10567
+Overfull \hbox (0.41145pt too wide) in paragraph at lines 10580--10582
 \T1/cmr/m/n/10 Ensuite, pour tout $\OML/cmm/m/it/10 i \OMS/cmsy/m/n/10 6\OT1/cm
 r/m/n/10 = \OML/cmm/m/it/10 j \OMS/cmsy/m/n/10 2 \U/stmry/m/n/10 J\OML/cmm/m/it
 /10 d \OT1/cmr/m/n/10 + 1; \OML/cmm/m/it/10 n\U/stmry/m/n/10 K$\T1/cmr/m/n/10 ,
@@ -5614,121 +5630,121 @@ cmr/m/n/10 0\OMS/cmsy/m/n/10 g ^^Z
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10572--10573
+Underfull \hbox (badness 10000) in paragraph at lines 10587--10588
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10576--10579
+Underfull \hbox (badness 10000) in paragraph at lines 10591--10594
 
  []
 
 [290]
 
 LaTeX Warning: Reference `Connexit√© de l'espace' on page 291 undefined on inpu
-t line 10616.
+t line 10631.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10623--10624
+Underfull \hbox (badness 10000) in paragraph at lines 10638--10639
 
  []
 
 [291]
-Underfull \hbox (badness 10000) in paragraph at lines 10664--10665
+Underfull \hbox (badness 10000) in paragraph at lines 10679--10680
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10668--10669
+Underfull \hbox (badness 10000) in paragraph at lines 10683--10684
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10671--10672
+Underfull \hbox (badness 10000) in paragraph at lines 10686--10687
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10674--10675
+Underfull \hbox (badness 10000) in paragraph at lines 10689--10690
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10677--10679
-
- []
-
-
-LaTeX Warning: Reference `rg1' on page 292 undefined on input line 10681.
-
-[292]
 Underfull \hbox (badness 10000) in paragraph at lines 10692--10694
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10708--10711
+LaTeX Warning: Reference `rg1' on page 292 undefined on input line 10696.
+
+[292]
+Underfull \hbox (badness 10000) in paragraph at lines 10707--10709
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10722--10723
+Underfull \hbox (badness 10000) in paragraph at lines 10723--10726
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10726--10727
+Underfull \hbox (badness 10000) in paragraph at lines 10737--10738
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10741--10742
 
  []
 
 [293]
-Underfull \hbox (badness 10000) in paragraph at lines 10751--10752
+Underfull \hbox (badness 10000) in paragraph at lines 10766--10767
 
  []
 
 [294]
-Underfull \hbox (badness 10000) in paragraph at lines 10762--10771
+Underfull \hbox (badness 10000) in paragraph at lines 10777--10786
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10774--10775
+Underfull \hbox (badness 10000) in paragraph at lines 10789--10790
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10784--10794
+Underfull \hbox (badness 10000) in paragraph at lines 10799--10809
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10797--10803
+Underfull \hbox (badness 10000) in paragraph at lines 10812--10818
 
  []
 
 [295]
-Underfull \hbox (badness 10000) in paragraph at lines 10822--10854
+Underfull \hbox (badness 10000) in paragraph at lines 10837--10869
 
  []
 
 
-Overfull \hbox (37.54675pt too wide) in paragraph at lines 10822--10854
+Overfull \hbox (37.54675pt too wide) in paragraph at lines 10837--10869
 \T1/cmr/m/n/10 D'autre part, $[][]\OML/cmm/m/it/10 QMQ[] \OT1/cmr/m/n/10 = [] [
 ] = []$
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10854--10861
+Underfull \hbox (badness 10000) in paragraph at lines 10869--10876
 
  []
 
 [296]
-Underfull \hbox (badness 10000) in paragraph at lines 10877--10878
+Underfull \hbox (badness 10000) in paragraph at lines 10892--10893
 
  []
 
 
-Overfull \hbox (14.07722pt too wide) in paragraph at lines 10879--10883
+Overfull \hbox (14.07722pt too wide) in paragraph at lines 10894--10898
 \T1/cmr/m/n/10 On note $\OML/cmm/m/it/10 A$ \T1/cmr/m/n/10 l'en-semble des po-l
 y-nÙme uni-taire de de-grÈ $\OML/cmm/m/it/10 n$ \T1/cmr/m/n/10 scindÈ ‡ ra-cine
 s simples sur $\U/msb/m/n/10 R\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X\OT1/cmr/m/n/1
@@ -5736,92 +5752,92 @@ s simples sur $\U/msb/m/n/10 R\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X\OT1/cmr/m/n/1
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10883--10911
+Underfull \hbox (badness 10000) in paragraph at lines 10898--10926
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10883--10911
+Underfull \hbox (badness 10000) in paragraph at lines 10898--10926
 
  []
 
 [297]
-Underfull \hbox (badness 10000) in paragraph at lines 10911--10934
+Underfull \hbox (badness 10000) in paragraph at lines 10926--10949
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10911--10934
+Underfull \hbox (badness 10000) in paragraph at lines 10926--10949
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10938--10939
+Underfull \hbox (badness 10000) in paragraph at lines 10953--10954
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10955--10965
+Underfull \hbox (badness 10000) in paragraph at lines 10970--10980
 
  []
 
 [298]
-Underfull \hbox (badness 10000) in paragraph at lines 10970--10972
+Underfull \hbox (badness 10000) in paragraph at lines 10985--10987
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10991--10992
+Underfull \hbox (badness 10000) in paragraph at lines 11006--11007
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10995--10996
+Underfull \hbox (badness 10000) in paragraph at lines 11010--11011
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10999--11000
+Underfull \hbox (badness 10000) in paragraph at lines 11014--11015
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11003--11004
+Underfull \hbox (badness 10000) in paragraph at lines 11018--11019
 
  []
 
 [299]
-Underfull \hbox (badness 10000) in paragraph at lines 11007--11008
+Underfull \hbox (badness 10000) in paragraph at lines 11022--11023
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11011--11012
+Underfull \hbox (badness 10000) in paragraph at lines 11026--11027
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11015--11016
+Underfull \hbox (badness 10000) in paragraph at lines 11030--11031
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11019--11020
+Underfull \hbox (badness 10000) in paragraph at lines 11034--11035
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11037--11038
+Underfull \hbox (badness 10000) in paragraph at lines 11052--11053
 
  []
 
 [300]
 
 LaTeX Warning: Reference `Th√©or√®me de Hall' on page 301 undefined on input li
-ne 11047.
+ne 11062.
 
 
-Overfull \hbox (2.16962pt too wide) in paragraph at lines 11056--11061
+Overfull \hbox (2.16962pt too wide) in paragraph at lines 11071--11076
 []\T1/cmr/m/n/10 Par hy-po-thËse de rÈ-cur-rence, $\OML/cmm/m/it/10 B[] \OMS/cm
 sy/m/n/10 2 []\OT1/cmr/m/n/10 (\U/eus/m/n/10 P[]\OT1/cmr/m/n/10 )$\T1/cmr/m/n/1
 0 . Donc $\OMS/cmsy/m/n/10 9\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 ^^U[]; [] ; ^^U[]
@@ -5832,118 +5848,116 @@ sy/m/n/10 2 []\OT1/cmr/m/n/10 (\U/eus/m/n/10 P[]\OT1/cmr/m/n/10 )$\T1/cmr/m/n/1
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11056--11061
+Underfull \hbox (badness 10000) in paragraph at lines 11071--11076
 
  []
 
 [301]
-Underfull \hbox (badness 10000) in paragraph at lines 11074--11075
+Underfull \hbox (badness 10000) in paragraph at lines 11089--11090
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11078--11080
+Underfull \hbox (badness 10000) in paragraph at lines 11101--11102
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11110--11111
+Underfull \hbox (badness 10000) in paragraph at lines 11139--11141
 
- []
-
-
-Overfull \hbox (65.16695pt too wide) in paragraph at lines 11112--11126
-\T1/cmr/m/n/10 Notons $\OML/cmm/m/it/10 C[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 s\
-OT1/cmr/m/n/10 )\OML/cmm/m/it/10 ; [] ; C[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 s\
-OT1/cmr/m/n/10 )$ \T1/cmr/m/n/10 les co-lonnes de $\OML/cmm/m/it/10 '\OT1/cmr/m
-/n/10 (\OML/cmm/m/it/10 s\OT1/cmr/m/n/10 )\OML/cmm/m/it/10 ;  f \OT1/cmr/m/n/10
- : []$ \T1/cmr/m/n/10 et $\OML/cmm/m/it/10 g \OT1/cmr/m/n/10 : []$\T1/cmr/m/n/1
-0 . 
  []
 
 [302]
-Underfull \hbox (badness 10000) in paragraph at lines 11137--11138
+Underfull \hbox (badness 10000) in paragraph at lines 11170--11171
+
+ []
+
+[303]
+Underfull \hbox (badness 10000) in paragraph at lines 11197--11198
 
  []
 
 
-Overfull \hbox (41.41391pt too wide) in paragraph at lines 11149--11153
+Overfull \hbox (41.41391pt too wide) in paragraph at lines 11209--11213
 [] \OMS/cmsy/m/n/10 ^^T [] [][] [] [][] \OT1/cmr/m/n/10 = [] [] [] [][] = [] \O
 ML/cmm/m/it/10 k [] [][]$\T1/cmr/m/n/10 . 
  []
 
-[303]
-Underfull \hbox (badness 10000) in paragraph at lines 11183--11184
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [304]
+Underfull \hbox (badness 10000) in paragraph at lines 11243--11244
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11187--11188
+Underfull \hbox (badness 10000) in paragraph at lines 11247--11248
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11191--11192
-
- []
-
-[304]
-Underfull \hbox (badness 10000) in paragraph at lines 11195--11196
+Underfull \hbox (badness 10000) in paragraph at lines 11251--11252
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11199--11200
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11203--11204
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11207--11208
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11212--11213
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11216--11217
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11220--11221
+Underfull \hbox (badness 10000) in paragraph at lines 11255--11256
 
  []
 
 [305]
-Underfull \hbox (badness 10000) in paragraph at lines 11240--11241
+Underfull \hbox (badness 10000) in paragraph at lines 11259--11260
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11244--11245
+Underfull \hbox (badness 10000) in paragraph at lines 11263--11264
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11248--11249
+Underfull \hbox (badness 10000) in paragraph at lines 11267--11268
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11281--11289
+Underfull \hbox (badness 10000) in paragraph at lines 11272--11273
 
  []
 
 
-Overfull \hbox (4.31648pt too wide) in paragraph at lines 11281--11289
+Underfull \hbox (badness 10000) in paragraph at lines 11276--11277
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11280--11281
+
+ []
+
+[306]
+Underfull \hbox (badness 10000) in paragraph at lines 11302--11303
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11306--11307
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11310--11311
+
+ []
+
+[307]
+Underfull \hbox (badness 10000) in paragraph at lines 11343--11351
+
+ []
+
+
+Overfull \hbox (4.31648pt too wide) in paragraph at lines 11343--11351
 \T1/cmr/m/n/10 Par rÈ-cur-rence sur $\OML/cmm/m/it/10 j \OMS/cmsy/m/n/10 2 \U/s
 tmry/m/n/10 J\OT1/cmr/m/n/10 1; \OML/cmm/m/it/10 n\U/stmry/m/n/10 K$ \T1/cmr/m/
 n/10 on construit en ap-pli-quant Rolle ‡ $\OML/cmm/m/it/10 y[]$ \T1/cmr/m/n/10
@@ -5951,68 +5965,8 @@ n/10 on construit en ap-pli-quant Rolle ‡ $\OML/cmm/m/it/10 y[]$ \T1/cmr/m/n/10
 m/n/10 2 \U/msb/m/n/10 N\OML/cmm/m/it/10 ;  y[] [] \OT1/cmr/m/n/10 =
  []
 
-[306]
-Underfull \hbox (badness 10000) in paragraph at lines 11297--11298
 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11301--11302
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11305--11307
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11307--11314
-
- []
-
-[307]
-Underfull \hbox (badness 10000) in paragraph at lines 11323--11324
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11326--11327
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11329--11330
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11332--11333
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11334--11335
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11336--11337
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11340--11341
-
- []
-
-[308]
-Underfull \hbox (badness 10000) in paragraph at lines 11357--11358
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11360--11361
+Underfull \hbox (badness 10000) in paragraph at lines 11359--11360
 
  []
 
@@ -6022,196 +5976,166 @@ Underfull \hbox (badness 10000) in paragraph at lines 11363--11364
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11366--11367
+Underfull \hbox (badness 10000) in paragraph at lines 11367--11369
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11372--11373
+Underfull \hbox (badness 10000) in paragraph at lines 11369--11376
+
+ []
+
+[308]
+Underfull \hbox (badness 10000) in paragraph at lines 11385--11386
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11376--11377
+Underfull \hbox (badness 10000) in paragraph at lines 11388--11389
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11391--11392
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11394--11395
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11396--11397
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11398--11399
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11402--11403
 
  []
 
 [309]
-Underfull \hbox (badness 10000) in paragraph at lines 11414--11415
+Underfull \hbox (badness 10000) in paragraph at lines 11419--11420
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11418--11433
+Underfull \hbox (badness 10000) in paragraph at lines 11422--11423
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11425--11426
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11428--11429
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11434--11435
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11438--11439
 
  []
 
 [310]
-Underfull \hbox (badness 10000) in paragraph at lines 11444--11445
+Underfull \hbox (badness 10000) in paragraph at lines 11476--11477
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11448--11449
+Underfull \hbox (badness 10000) in paragraph at lines 11480--11495
 
  []
 
 [311]
-Underfull \hbox (badness 10000) in paragraph at lines 11463--11469
+Underfull \hbox (badness 10000) in paragraph at lines 11506--11507
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11473--11474
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11489--11491
+Underfull \hbox (badness 10000) in paragraph at lines 11510--11511
 
  []
 
 [312]
-Underfull \hbox (badness 10000) in paragraph at lines 11504--11505
+Underfull \hbox (badness 10000) in paragraph at lines 11525--11531
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11535--11536
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11551--11553
 
  []
 
 [313]
-Underfull \hbox (badness 10000) in paragraph at lines 11511--11513
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11514--11515
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11516--11517
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11518--11519
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11525--11526
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11529--11531
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11552--11553
+Underfull \hbox (badness 10000) in paragraph at lines 11566--11567
 
  []
 
 [314]
-Underfull \hbox (badness 10000) in paragraph at lines 11556--11558
+Underfull \hbox (badness 10000) in paragraph at lines 11573--11575
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11576--11577
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11578--11579
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11580--11581
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11587--11588
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11591--11593
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11614--11615
 
  []
 
 [315]
-Underfull \hbox (badness 10000) in paragraph at lines 11611--11612
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11613--11614
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11616--11617
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11619--11620
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11622--11623
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11625--11626
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11627--11628
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11629--11630
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11631--11643
+Underfull \hbox (badness 10000) in paragraph at lines 11618--11620
 
  []
 
 [316]
-Underfull \hbox (badness 10000) in paragraph at lines 11647--11648
+Underfull \hbox (badness 10000) in paragraph at lines 11673--11674
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11650--11651
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11653--11654
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11656--11657
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11659--11660
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11662--11663
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11664--11665
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11666--11667
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11669--11670
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11671--11672
-
- []
-
-[317]
 Underfull \hbox (badness 10000) in paragraph at lines 11675--11676
 
  []
@@ -6222,73 +6146,160 @@ Underfull \hbox (badness 10000) in paragraph at lines 11678--11679
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11682--11683
+Underfull \hbox (badness 10000) in paragraph at lines 11681--11682
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11686--11687
+Underfull \hbox (badness 10000) in paragraph at lines 11684--11685
 
  []
 
 
-LaTeX Warning: Hyper reference `Equation de la chaleur' on page 318 undefined o
-n input line 11690.
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 11690--11691
-
- []
-
-[318]
-Underfull \hbox (badness 10000) in paragraph at lines 11697--11698
+Underfull \hbox (badness 10000) in paragraph at lines 11687--11688
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11701--11702
+Underfull \hbox (badness 10000) in paragraph at lines 11689--11690
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11705--11706
+Underfull \hbox (badness 10000) in paragraph at lines 11691--11692
 
  []
 
 
+Underfull \hbox (badness 10000) in paragraph at lines 11693--11705
+
+ []
+
+[317]
 Underfull \hbox (badness 10000) in paragraph at lines 11709--11710
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11713--11715
+Underfull \hbox (badness 10000) in paragraph at lines 11712--11713
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11715--11716
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11718--11719
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11721--11722
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11724--11725
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11726--11727
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11728--11729
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11731--11732
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11733--11734
+
+ []
+
+[318]
+Underfull \hbox (badness 10000) in paragraph at lines 11737--11738
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11740--11741
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11744--11745
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11748--11749
+
+ []
+
+
+LaTeX Warning: Hyper reference `Equation de la chaleur' on page 319 undefined o
+n input line 11752.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11752--11753
 
  []
 
 [319]
-Underfull \hbox (badness 10000) in paragraph at lines 11742--11743
+Underfull \hbox (badness 10000) in paragraph at lines 11759--11760
 
  []
 
-[320] [321]
-Underfull \hbox (badness 10000) in paragraph at lines 11787--11788
+
+Underfull \hbox (badness 10000) in paragraph at lines 11763--11764
 
  []
 
-[322]
-Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [323]
-Underfull \hbox (badness 10000) in paragraph at lines 11894--11909
+Underfull \hbox (badness 10000) in paragraph at lines 11767--11768
 
  []
 
-[324]
-Underfull \hbox (badness 10000) in paragraph at lines 11917--11918
+
+Underfull \hbox (badness 10000) in paragraph at lines 11771--11772
 
  []
 
-[325] 
+
+Underfull \hbox (badness 10000) in paragraph at lines 11775--11777
+
+ []
+
+[320]
+Underfull \hbox (badness 10000) in paragraph at lines 11804--11805
+
+ []
+
+[321] [322]
+Underfull \hbox (badness 10000) in paragraph at lines 11849--11850
+
+ []
+
+[323] [324]
+Underfull \hbox (badness 10000) in paragraph at lines 11952--11967
+
+ []
+
+[325]
+Underfull \hbox (badness 10000) in paragraph at lines 11975--11976
+
+ []
+
+[326] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 (Analyse.aux)
  ***********
@@ -6302,15 +6313,20 @@ LaTeX Warning: There were undefined references.
 
 LaTeX Warning: There were multiply-defined labels.
 
-Package rerunfilecheck Info: File `Analyse.out' has not changed.
-(rerunfilecheck)             Checksum: 21F9D68243B39A5C34D44F6FC751411B;103659.
 
+Package rerunfilecheck Warning: File `Analyse.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `Analyse.out':
+(rerunfilecheck)             Before: 74D61885F3AD30AD5B1ACCBD18DBCC19;103849
+(rerunfilecheck)             After:  FDF3618A13DB54E077D12B4D3C661F15;103862.
  ) 
 Here is how much of TeX's memory you used:
- 34212 strings out of 467871
- 634667 string characters out of 5418376
+ 34239 strings out of 467871
+ 635158 string characters out of 5418376
  1198173 words of memory out of 5000000
- 59753 multiletter control sequences out of 15000+600000
+ 59765 multiletter control sequences out of 15000+600000
  656052 words of font info for 124 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  89i,14n,107p,1228b,1117s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -6357,9 +6373,9 @@ ms/MiKTeX/fonts/type1/public/hoekwater/stmary10.pfb><C:/Users/estev/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/public/hoekwater/stmary7.pfb><C:/Users/estev/App
 Data/Local/Programs/MiKTeX/fonts/type1/urw/zapfchan/uzcmi8a.pfb><C:/Users/estev
 /AppData/Local/Programs/MiKTeX/fonts/type1/public/yhmath/yhcmex.pfb>
-Output written on Analyse.pdf (328 pages, 2947589 bytes).
+Output written on Analyse.pdf (329 pages, 2958884 bytes).
 PDF statistics:
- 7991 PDF objects out of 8907 (max. 8388607)
- 2788 named destinations out of 2984 (max. 500000)
- 3816 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 8018 PDF objects out of 8907 (max. 8388607)
+ 2803 named destinations out of 2984 (max. 500000)
+ 3824 words of extra memory for PDF output out of 10000 (max. 10000000)
 
